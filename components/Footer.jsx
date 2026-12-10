@@ -13,6 +13,7 @@ export default function Footer() {
           <li><a href="/about">How Legends works</a></li>
           <li><a href="/events">Legends10</a></li>
           <li><a href="/events/online">Online</a></li>
+          <li><a href="/conferences">Conferences</a></li>
           <li><a href="/ai-platform">AI platform</a></li>
           <li><a href="/blog">Blog</a></li>
         </ul></div>

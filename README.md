@@ -16,11 +16,13 @@ npm run build && npm start
 | `/events` | `app/events/page.jsx` - in person (next dinner + cards), online (sessions, upcoming first) |
 | `/events/<slug>` | `app/events/[slug]/page.jsx` - dinner page (video hero, why, guest list, form with the table, evening, gallery, FAQ) |
 | `/events/legends-online-06` | `app/events/legends-online-06/page.jsx` - online session page |
+| `/conferences` | `app/conferences/page.jsx` - Legends Flagship Miami 2027 (format, agenda, speaker partnership, previous events, network, join the lineup) |
 | `/blog` | `app/blog/page.jsx` - essays |
 | `/blog/<slug>` | `app/blog/[slug]/page.jsx` - essay page |
 
 ## Content
 - `data/events.js` - dinners (city, date, summit week). Past dates drop off at build time. Hero video per city: `legends.app/events/<slug>/media/hero.mp4`.
+- `data/conferences.js` - conferences page content (Legends Flagship Miami 2027), photos in `public/conferences/`. Styles: `app/conferences.css`.
 - `data/online.js` - next Legends Online session (TODO: confirm speaker/date) and previous sessions.
 - `data/blog.js` - essays. The full text is pulled from `belegends.club/blog/<slug>` at build time and refreshed every hour (`lib/essay.js`, needs `node-html-parser`). If that fails the page links to the original.
 - `components/ApplyModal.jsx` - Apply to join / Member login modal.

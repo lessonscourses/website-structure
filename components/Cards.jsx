@@ -111,6 +111,7 @@ export function EssayCard({ e, big = false }) {
 
 // The next dinner, shown large with a countdown
 export function FeaturedEvent({ e, wide = false }) {
+  if (!e) return null; // no upcoming dinner left in data/events.js
   const day = { Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Fri: 'Friday' }[e.dow] || e.dow;
   return (
     <a className={'fe' + (wide ? ' wide' : '')} href={e.url}>
@@ -131,6 +132,7 @@ export function FeaturedEvent({ e, wide = false }) {
 
 // Next dinner on the left, the following ones listed on the right
 export function Upcoming({ events }) {
+  if (!events || events.length === 0) return <NoEvents />;
   return (
     <div className="up">
       <div className="rv up-main"><FeaturedEvent e={events[0]} /></div>
