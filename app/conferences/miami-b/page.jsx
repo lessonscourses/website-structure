@@ -5,8 +5,9 @@ import FloorPlan from '@/components/conf/FloorPlan';
 import InviteForm from '@/components/conf/InviteForm';
 import DinnerLoop from '@/components/conf/DinnerLoop';
 import Partner from '@/components/conf/Partner';
+import { TEAM_ICONS } from '@/components/conf/TeamIcons';
 import {
-  FLAGSHIP as F, HERO_VIDEO, FORMAT, ACTS, KINDS, PAST, PAST_SPEAKERS, NETWORK, RECENT_DINNERS, FAQ,
+  FLAGSHIP as F, HERO_VIDEO, FORMAT, ACTS, KINDS, JOURNEY, PAST, PAST_SPEAKERS, NETWORK, RECENT_DINNERS, FAQ,
   TEAM, DISCLAIMER,
 } from '@/data/conferences';
 import '../../conferences-x.css';
@@ -79,6 +80,8 @@ export default function MiamiNight() {
           <div>
             <h2 className="nb-h2 rv d1">Ten tables.<br /><span>Seated by mandate, not by chance.</span></h2>
             <p className="nb-p rv d2">We place guests by what they invest in, so the person next to you is someone worth meeting. The stage is the reason to come; the tables are the reason it pays off.</p>
+            <p className="nb-p rv d2">{FORMAT[0][2]}</p>
+            <ul className="nb-oc rv d3">{JOURNEY.map(([h, p]) => <li key={h}><b>{h}</b>{p}</li>)}</ul>
           </div>
           <FloorPlan tone="dark" />
         </div></section>
@@ -109,7 +112,7 @@ export default function MiamiNight() {
           <div className="nb-thumbs rv">{[4, 3, 8].map((i) => <img key={i} src={PAST.gallery[i].img} alt={PAST.gallery[i].caption} loading="lazy" />)}</div>
           <div className="nb-team rv">
             <h3>The team behind the evening.<span>A dedicated team handles every detail, so you can focus entirely on your session and conversations.</span></h3>
-            <ul>{TEAM.map(([h, p]) => <li key={h}><b>{h}</b>{p}</li>)}</ul>
+            <ul>{TEAM.map(([h, p], i) => <li key={h}>{i === 0 ? <img className="nb-yanis" src="/brand/yanis.webp" alt="Yanis Chkhatval" loading="lazy" /> : <span className="nb-ico">{TEAM_ICONS[i - 1]}</span>}<b>{i === 0 ? 'Yanis Chkhatval' : h}</b>{i === 0 && <em>Founder</em>}{p}</li>)}</ul>
           </div>
         </div></section>
 

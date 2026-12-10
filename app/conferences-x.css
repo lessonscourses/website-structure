@@ -235,3 +235,13 @@
 .nb-room .fp{width:100%;max-width:560px;justify-self:end}
 .fp-t{transition:opacity .3s,transform .4s}
 @media (max-width:760px){.nb-act-t{font-size:26px}.nb-room .fp{overflow:visible;margin:0;padding:0}.nb-room .fp svg{min-width:0}}
+
+/* --- round 6 --- */
+.nb-when{font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-hi)}
+.nb-oc{grid-template-columns:1fr 1fr 1fr}
+.nb-team li{display:flex;flex-direction:column}
+.nb-ico{display:block;width:44px;height:44px;margin-bottom:12px;color:var(--gold-hi)}
+.nb-ico svg{width:44px;height:44px}
+.nb-yanis{width:56px;height:56px;margin-bottom:12px;border-radius:50%;object-fit:cover;object-position:50% 15%;background:radial-gradient(circle at 50% 80%,rgba(226,190,112,.6),#2b2417)}
+.nb-team li em{display:block;margin:-2px 0 6px;font-style:normal;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+@media (max-width:760px){.nb-oc{grid-template-columns:1fr}}

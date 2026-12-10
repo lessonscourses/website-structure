@@ -5,6 +5,7 @@ import SeatTable from '@/components/SeatTable';
 import InviteForm from '@/components/conf/InviteForm';
 import DinnerLoop from '@/components/conf/DinnerLoop';
 import Partner from '@/components/conf/Partner';
+import { TEAM_ICONS } from '@/components/conf/TeamIcons';
 import {
   FLAGSHIP as F, HERO_VIDEO, FORMAT, JOURNEY, ACTS, KINDS, TEAM,
   PAST, PAST_SPEAKERS, NETWORK, RECENT_DINNERS, FAQ, DISCLAIMER,
@@ -26,13 +27,6 @@ const actMeta = (a) => {
 // a session line says its kind and length once; food and networking titles already say what they are
 const kindLine = (k, m) => (k === 'food' || k === 'net' ? null : `${KINDS[k]} · ${m} min${k === 'panel' ? ' + Q&A' : ''}`);
 const text = (p) => p.replace(/^\d+ min( plus Q&A)?\. /, '');
-// line icons for the team roles: production, moderators, media, guest relations
-const ICONS = [
-  <svg key="p" viewBox="0 0 24 24"><path d="M4 8h16v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" /><path d="m4 8 2.5-4h3L7 8m4.5 0L14 4h3l-2.5 4" /></svg>,
-  <svg key="m" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" /></svg>,
-  <svg key="c" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2.5h7L17 8h3v11H4z" /><circle cx="12" cy="13" r="3.5" /></svg>,
-  <svg key="g" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5" /><path d="m9.5 12 1.8 1.8 3.4-3.6M11 18.5h2" /></svg>,
-];
 const GALLERY = [0, 3, 4, 2, 8].map((i) => PAST.gallery[i]);
 
 export default function MiamiA() {
@@ -142,13 +136,13 @@ export default function MiamiA() {
             </div>
             <div className="cf-crew-grid">
               <figure className="cf-founder rv">
-                <figcaption><span>{TEAM[0][0]}</span><b>Yanis Chkhatval</b><p>{TEAM[0][1]}</p></figcaption>
+                <figcaption><b>Yanis Chkhatval</b><span>{TEAM[0][0]}</span><p>{TEAM[0][1]}</p></figcaption>
                 <img src="/brand/yanis.webp" alt="Yanis Chkhatval, founder of Legends" loading="lazy" />
               </figure>
               <ul className="cf-roles">
                 {TEAM.slice(1).map(([h, p], i) => (
                   <li key={h} className="rv" style={{ transitionDelay: i * 0.08 + 's' }}>
-                    <span className="cf-ico" aria-hidden="true">{ICONS[i]}</span>
+                    <span className="cf-ico">{TEAM_ICONS[i]}</span>
                     <b>{h}</b><p>{p}</p>
                   </li>
                 ))}

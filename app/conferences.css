@@ -140,7 +140,7 @@
 
 /* ===== Miami A additions ===== */
 /* hero text starts below the drifting city name, as on the dinner pages */
-@media (min-width:761px){.evp.cf .eh{padding-top:calc(clamp(90px,10.5vw,150px) + 170px)!important}}
+@media (min-width:761px){.evp.cf .eh{padding-top:calc(clamp(90px,10.5vw,150px) + 225px)!important}}
 .cf .eh-h{max-width:820px}
 
 /* the format: five numbered rows */
@@ -318,3 +318,27 @@
 .cf-roles p{margin-top:6px;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
 @media (max-width:900px){.cf-crew-grid{grid-template-columns:1fr}.cf-founder{min-height:360px}}
 @media (max-width:560px){.cf-roles{grid-template-columns:1fr}.cf-founder figcaption{max-width:62%}.cf-founder img{height:70%;right:-12%}}
+
+/* --- round 6 --- */
+/* format cards: dark on hover again, same smooth easing both ways */
+.cf-fc-c,.cf-fc b,.cf-fc h3,.cf-fc p{transition:transform .6s cubic-bezier(.22,.61,.36,1),opacity .5s cubic-bezier(.22,.61,.36,1),background-color .6s ease,border-color .6s ease,box-shadow .6s ease,color .6s ease,-webkit-text-stroke-color .6s ease!important}
+@media (hover:hover) and (min-width:901px){
+  .cf-fc-c:hover,.cf-fc-c:focus-visible{transform:translateY(-6px);background:#211d16;border-color:#211d16;box-shadow:0 28px 56px -32px rgba(33,29,22,.55)}
+  .cf-fc-c:hover b,.cf-fc-c:focus-visible b{color:var(--gold-hi);-webkit-text-stroke-color:var(--gold-hi);transform:scale(.5)}
+  .cf-fc-c:hover p,.cf-fc-c:focus-visible p{color:rgba(255,255,255,.82)}
+  .cf-fc-c:not(:hover) h3{transition-delay:.12s!important}
+}
+/* team: heading with text under it, founder caption as plain text, icons without tiles */
+.cf-crew-h{display:block}
+.cf-crew-h p{margin-top:12px;max-width:620px}
+.cf-founder figcaption>b{margin-top:0}
+.cf-founder figcaption>span{display:block;margin-top:8px;padding:0;border-radius:0;background:none;font-size:15px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.cf-roles{gap:0 clamp(24px,3vw,48px);align-content:center;padding:4px 0}
+.cf-roles li{padding:26px 0;border:0;border-top:1px solid rgba(169,126,40,.25);border-radius:0;background:none}
+.cf-roles li:nth-child(-n+2){border-top:0}
+.cf-roles li:hover{transform:none;box-shadow:none}
+.cf-ico{display:block;width:48px;height:48px;border-radius:0;background:none;color:var(--gold-d)}
+.cf-ico svg{width:48px;height:48px;fill:currentColor;stroke:none}
+.cf-roles li:hover .cf-ico{transform:translateY(-3px)}
+.cf-roles b{margin-top:14px}
+@media (max-width:560px){.cf-roles li:nth-child(2){border-top:1px solid rgba(169,126,40,.25)}}
