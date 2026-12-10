@@ -70,7 +70,7 @@ export const RECENT_DINNERS = [
   ['Singapore', '8 Oct 2026', 'singapore-081026', `${PB}/sxxpr1szvneou6e/legends_singapore_08_october_dinner_site_1_shbyyrgnni.jpg`],
 ].map(([city, date, slug, img]) => ({ city, date, img, url: `https://legends.app/events/${slug}` }));
 
-export const PARTNER_INTRO = 'A keynote or a seat on a panel discussion. This is what you get and what you bring. Reach out and we will get back to you within 2 business days with your proposed slot and panel lineup.';
+export const PARTNER_INTRO = 'A keynote or a seat on a panel discussion. Leave a request and we will get back to you within 2 business days with your proposed slot and panel lineup.';
 
 export const SPEAKER_GETS = [
   ['Up to 100 investors.', 'General partners, family offices and private allocators. Strictly private, no general public.'],

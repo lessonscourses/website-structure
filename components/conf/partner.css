@@ -20,3 +20,6 @@
 .pt.dark .pt-head p,.pt.dark .pt-col p{color:rgba(255,255,255,.6)}
 @media (max-width:900px){.pt-head,.pt-cols{grid-template-columns:1fr}.pt-cols{gap:0}}
 @media (max-width:560px){.pt-col li{grid-template-columns:44px 1fr;gap:12px}.pt-col li i{font-size:26px}}
+/* heading, then the text under it (no side column) */
+.pt-head{grid-template-columns:1fr;gap:18px;align-items:start}
+.pt-head>div{max-width:640px}
