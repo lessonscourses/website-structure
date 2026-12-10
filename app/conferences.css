@@ -342,3 +342,29 @@
 .cf-roles li:hover .cf-ico{transform:translateY(-3px)}
 .cf-roles b{margin-top:14px}
 @media (max-width:560px){.cf-roles li:nth-child(2){border-top:1px solid rgba(169,126,40,.25)}}
+
+/* --- round 7 --- */
+@media (min-width:761px){.evp.cf .eh-city{top:clamp(130px,11.5vw,170px)}}
+.cf .tk2 dt{font-size:13.5px;font-weight:500}
+.cf .tk2 dd{margin-top:6px;font-size:clamp(17px,1.4vw,20px);font-weight:700;letter-spacing:-.01em}
+.cf .tk2 dl{max-width:none}
+.cf .tk2 dl div{padding-top:24px;padding-bottom:26px}
+/* one big table in the apply card */
+.cf-table1{margin:18px auto 22px;max-width:320px}
+/* previous event: heading, text and plain stats in one column */
+.cf-prev-h{grid-template-columns:minmax(0,760px)}
+.cf-pstats{margin-top:28px;max-width:560px;border-top:0}
+.cf-pstats li,.cf-pstats li+li{padding:0;border:0}
+.cf-pstats b{color:var(--ink);font-size:clamp(32px,3vw,44px)}
+/* team: narrower founder card, more air, text not wider than the heading */
+.cf-crew-h h3{display:inline-block}
+.cf-crew-h p{max-width:520px}
+.cf-crew-grid{grid-template-columns:minmax(0,.82fr) minmax(0,1.5fr);gap:clamp(28px,4vw,64px)}
+.cf-founder{min-height:470px}
+.cf-founder figcaption{position:absolute;left:0;bottom:0;max-width:62%;padding:clamp(26px,3vw,34px)}
+.cf-founder img{height:92%;right:-14%}
+@media (max-width:900px){.cf-founder{min-height:420px}.cf-founder img{right:-6%}}
+.cf-founder::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(0deg,rgba(18,14,9,.94) 0%,rgba(18,14,9,.75) 26%,transparent 52%);pointer-events:none}
+.cf-founder figcaption{z-index:1;max-width:100%}
+.cf-founder figcaption p{max-width:300px}
+.cf-founder img{right:-18%;height:90%}

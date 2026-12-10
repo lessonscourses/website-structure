@@ -50,11 +50,11 @@ export const ACTS = [
 
 // The format: 5 things that define the evening (speaker concept, page 2)
 export const FORMAT = [
-  ['100', 'Up to 100 seats. Investors only.', 'General partners, venture partners, family offices and private investors. Guests are curated through Legends10 dinners and vetted directly by the founders. Every seat is reviewed.'],
-  ['10', '10 speakers. 2 keynotes and 2 panel discussions.', '15-minute keynotes and 30-minute moderated panel discussions, 4 panelists each, including Q&A. Topics reflect what our network actively backs: AI and frontier technology, energy, and cross-border, multi-stage co-investing.'],
-  ['6', 'Portfolio showcase. Investors present what they have backed.', '6 investors take the stage for 7 minutes each to present a standout company from their own portfolio: their investment thesis and what the company needs now, whether co-investors, customers or expertise. Pure peer-to-peer deal flow.'],
-  ['2', '2 rounds of food and drinks.', 'Designed for movement, not a seated dinner. The first round is served as doors open, before the first talk. The second arrives before the second panel discussion. Open networking runs throughout the evening, with an open bar until 10:00 pm.'],
-  ['6h', '4:00 pm to 10:00 pm.', 'The stage program runs from 4:45 pm to 8:50 pm, followed by drinks, music and open conversations until 10:00 pm. Timing is preliminary and subject to final confirmation.'],
+  ['100', 'Up to 100 seats. Investors only', 'General partners, venture partners, family offices and private investors. Guests are curated through Legends10 dinners and vetted directly by the founders. Every seat is reviewed.'],
+  ['10', '10 speakers. 2 keynotes and 2 panel discussions', '15-minute keynotes and 30-minute moderated panel discussions, 4 panelists each, including Q&A. Topics reflect what our network actively backs: AI and frontier technology, energy, and cross-border, multi-stage co-investing.'],
+  ['6', 'Portfolio showcase. Investors present what they have backed', '6 investors take the stage for 7 minutes each to present a standout company from their own portfolio: their investment thesis and what the company needs now, whether co-investors, customers or expertise. Pure peer-to-peer deal flow.'],
+  ['2', '2 rounds of food and drinks', 'Designed for movement, not a seated dinner. The first round is served as doors open, before the first talk. The second arrives before the second panel discussion. Open networking runs throughout the evening, with an open bar until 10:00 pm.'],
+  ['6h', '4:00 pm to 10:00 pm', 'The stage program runs from 4:45 pm to 8:50 pm, followed by drinks, music and open conversations until 10:00 pm. Timing is preliminary and subject to final confirmation.'],
 ];
 
 // Last 8 Legends10 dinners (as on legends.app/events)
@@ -73,17 +73,17 @@ export const RECENT_DINNERS = [
 export const PARTNER_INTRO = 'A keynote or a seat on a panel discussion. Leave a request and we will get back to you within 2 business days with your proposed slot and panel lineup.';
 
 export const SPEAKER_GETS = [
-  ['Up to 100 investors.', 'General partners, family offices and private allocators. Strictly private, no general public.'],
-  ['15 to 30 minutes of stage time.', 'A solo keynote or a featured panel discussion seat.'],
-  ['Curated introductions before and after.', 'Pre-event visibility via your profile in the Legends app, with all inbound connection requests routed directly to you afterwards.'],
-  ['Video and photo set.', 'Your session professionally filmed and edited into ready-to-share clips for your own channels, plus a full photo set.'],
+  ['Up to 100 investors', 'General partners, family offices and private allocators. Strictly private, no general public.'],
+  ['15 to 30 minutes of stage time', 'A solo keynote or a featured panel discussion seat.'],
+  ['Curated introductions before and after', 'Pre-event visibility via your profile in the Legends app, with all inbound connection requests routed directly to you afterwards.'],
+  ['Video and photo set', 'Your session professionally filmed and edited into ready-to-share clips for your own channels, plus a full photo set.'],
 ];
 
 export const SPEAKER_BRINGS = [
-  ['A soft confirmation by 30 December 2026.', 'Just a yes, so we can lock in the date and finalize the lineup together.'],
-  ['Your topic, short bio and headshot.', 'For the official program and your Legends app profile.'],
-  ['Arrival by 3:30 pm.', 'A quick 20-minute run-through with the moderators and fellow panelists.'],
-  ['Your presence for the evening.', 'The most meaningful deals and partnerships happen off stage, during the networking.'],
+  ['A soft confirmation by 30 December 2026', 'Just a yes, so we can lock in the date and finalize the lineup together.'],
+  ['Your topic, short bio and headshot', 'For the official program and your Legends app profile.'],
+  ['Arrival by 3:30 pm', 'A quick 20-minute run-through with the moderators and fellow panelists.'],
+  ['Your presence for the evening', 'The most meaningful deals and partnerships happen off stage, during the networking.'],
   ['Travel and accommodation', 'are arranged individually once the date is confirmed.'],
 ];
 
