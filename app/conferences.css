@@ -285,3 +285,36 @@
 /* dinners strip inside the dark network block */
 .cf-net .dl{margin-top:clamp(56px,7vw,96px)}
 .cf-l10-t{font-size:clamp(26px,2.6vw,38px);font-weight:700;letter-spacing:-.03em;color:#fff}
+
+/* --- round 5 --- */
+/* format cards: softer hover, no plus */
+@media (hover:hover) and (min-width:901px){
+  .cf-fc p{color:var(--ink-2)}
+  .cf-fc-c:hover,.cf-fc-c:focus-visible{transform:translateY(-4px);background:#f6efe2;border-color:rgba(197,153,58,.35);box-shadow:0 22px 44px -32px rgba(60,45,20,.45)}
+  .cf-fc-c:hover b,.cf-fc-c:focus-visible b{color:rgba(212,173,90,.25);-webkit-text-stroke-color:var(--gold)}
+}
+.cf-fc-c,.cf-fc b,.cf-fc p,.cf-fc h3{transition-duration:.55s}
+.cf-pnote{margin-top:16px;font-size:13.5px;color:var(--ink-3)}
+/* team: founder card + role tiles with icons */
+.cf-crew{margin-top:clamp(56px,6vw,90px)}
+.cf-crew-h{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 60px;flex-wrap:wrap;margin-bottom:clamp(22px,2.6vw,32px)}
+.cf-crew-h h3{font-size:clamp(30px,3.2vw,46px);font-weight:700;letter-spacing:-.035em;line-height:1.05}
+.cf-crew-h p{max-width:440px;font-size:16px;line-height:1.55;color:var(--ink-2)}
+.cf-crew-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:12px}
+.cf-founder{position:relative;margin:0;min-height:400px;overflow:hidden;border-radius:28px;background:radial-gradient(70% 70% at 80% 85%,rgba(226,190,112,.55),transparent 70%),linear-gradient(160deg,#2b2417,#15120d);color:#fff}
+.cf-founder img{position:absolute;right:-4%;bottom:0;height:88%;width:auto;object-fit:contain;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.cf-founder:hover img{transform:scale(1.03)}
+.cf-founder figcaption{position:relative;z-index:1;max-width:58%;padding:clamp(26px,3vw,36px)}
+.cf-founder span{display:inline-block;padding:6px 12px;border-radius:999px;background:rgba(226,190,112,.18);font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-hi)}
+.cf-founder b{display:block;margin-top:16px;font-size:clamp(26px,2.4vw,34px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.cf-founder p{margin-top:12px;font-size:15px;line-height:1.55;color:rgba(255,255,255,.72)}
+.cf-roles{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cf-roles li{padding:24px;border-radius:24px;background:#fdfcf8;border:1px solid var(--line);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .3s}
+.cf-roles li:hover{transform:translateY(-4px);border-color:rgba(197,153,58,.4);box-shadow:0 22px 44px -32px rgba(60,45,20,.45)}
+.cf-ico{display:grid;place-items:center;width:50px;height:50px;border-radius:16px;background:linear-gradient(150deg,#f3e6c9,#e7d1a2);color:#8a6620;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.cf-roles li:hover .cf-ico{transform:rotate(-8deg) scale(1.06)}
+.cf-ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cf-roles b{display:block;margin-top:18px;font-size:18px;font-weight:700;letter-spacing:-.02em}
+.cf-roles p{margin-top:6px;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+@media (max-width:900px){.cf-crew-grid{grid-template-columns:1fr}.cf-founder{min-height:360px}}
+@media (max-width:560px){.cf-roles{grid-template-columns:1fr}.cf-founder figcaption{max-width:62%}.cf-founder img{height:70%;right:-12%}}
