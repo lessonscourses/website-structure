@@ -5,7 +5,7 @@ import './partner.css';
 
 const Arr = () => <svg className="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
 
-export default function Partner({ tone = 'light', title = 'Speaker partnership.', sub = 'Want to join the lineup?' }) {
+export default function Partner({ tone = 'light', title = 'Speaker partnership.', sub = 'What you get and what you bring.' }) {
   const col = (h, list) => (
     <div className="pt-col rv">
       <h3>{h}</h3>

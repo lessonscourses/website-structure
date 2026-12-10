@@ -6,7 +6,7 @@ import InviteForm from '@/components/conf/InviteForm';
 import DinnerLoop from '@/components/conf/DinnerLoop';
 import Partner from '@/components/conf/Partner';
 import {
-  FLAGSHIP as F, HERO_VIDEO, FORMAT, ACTS, KINDS, AUDIENCE, OUTCOMES, PAST, PAST_SPEAKERS, NETWORK, RECENT_DINNERS, FAQ,
+  FLAGSHIP as F, HERO_VIDEO, FORMAT, ACTS, KINDS, PAST, PAST_SPEAKERS, NETWORK, RECENT_DINNERS, FAQ,
   TEAM, DISCLAIMER,
 } from '@/data/conferences';
 import '../../conferences-x.css';
@@ -16,6 +16,10 @@ import '../../conferences-x.css';
 export const metadata = { title: 'Legends Flagship Miami 2027 (B) - Conferences', description: 'One night in Miami for 100 investors. Invitation only.' };
 
 const Arr = ({ c = 'arr' }) => <svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
+
+// a session line says its kind and length once; food and networking titles already say what they are
+const kindLine = (k, m) => (k === 'food' || k === 'net' ? null : `${KINDS[k]} · ${m} min${k === 'panel' ? ' + Q&A' : ''}`);
+const text = (p) => p.replace(/^\d+ min( plus Q&A)?\. /, '');
 
 export default function MiamiNight() {
   const strip = [...PAST_SPEAKERS, ...PAST_SPEAKERS];
@@ -61,7 +65,7 @@ export default function MiamiNight() {
                 <p className="nb-act-t">{a.from} - {a.to}</p>
                 <h3>{a.title}</h3>
                 <ul>
-                  {a.items.map(([t, m, k, h, d]) => <li key={t} className={'k-' + k}><time>{t.replace(' pm', '')}</time><span>{h}<em>{KINDS[k]} · {m} min</em>{d && <small>{d}</small>}</span></li>)}
+                  {a.items.map(([t, m, k, h, d]) => <li key={t} className={'k-' + k}><time>{t.replace(' pm', '')}</time><span>{h}{kindLine(k, m) && <em>{kindLine(k, m)}</em>}{d && <small>{text(d)}</small>}</span></li>)}
                 </ul>
               </article>
             ))}
@@ -75,8 +79,6 @@ export default function MiamiNight() {
           <div>
             <h2 className="nb-h2 rv d1">Ten tables.<br /><span>Seated by mandate, not by chance.</span></h2>
             <p className="nb-p rv d2">We place guests by what they invest in, so the person next to you is someone worth meeting. The stage is the reason to come; the tables are the reason it pays off.</p>
-            <ul className="nb-pills rv d3">{AUDIENCE.map((a) => <li key={a}>{a}</li>)}</ul>
-            <ul className="nb-oc rv d3">{OUTCOMES.map(([h, p]) => <li key={h}><b>{h}</b>{p}</li>)}</ul>
           </div>
           <FloorPlan tone="dark" />
         </div></section>
@@ -106,7 +108,7 @@ export default function MiamiNight() {
           </div>
           <div className="nb-thumbs rv">{[4, 3, 8].map((i) => <img key={i} src={PAST.gallery[i].img} alt={PAST.gallery[i].caption} loading="lazy" />)}</div>
           <div className="nb-team rv">
-            <h3>The team behind the evening.<span>A dedicated team handles every detail, so speakers and guests can focus on their sessions and conversations.</span></h3>
+            <h3>The team behind the evening.<span>A dedicated team handles every detail, so you can focus entirely on your session and conversations.</span></h3>
             <ul>{TEAM.map(([h, p]) => <li key={h}><b>{h}</b>{p}</li>)}</ul>
           </div>
         </div></section>
@@ -138,7 +140,7 @@ export default function MiamiNight() {
         <section className="nb-sec nb-close"><div className="wrap">
           <p className="nb-word sm rv" aria-hidden="true">MIAMI</p>
           <h2 className="nb-h2 rv d1">February 2027, Miami.</h2>
-          <p className="nb-p nb-close-p rv d1">4:00 pm to 10:00 pm. Up to 100 investors, 10 speakers, 2 keynotes, 2 panel discussions, portfolio showcases, food, drinks and open networking.</p>
+          <p className="nb-p nb-close-p rv d1">Preliminary. The exact date and the venue are being finalized and will be confirmed, together with the full speaker lineup, by 30 December 2026. 4:00 pm to 10:00 pm. Up to 100 investors, 10 speakers, 2 keynotes, 2 panel discussions, portfolio showcases, food, drinks and open networking.</p>
           <a className="btn gold big rv d2" href="#apply">Request an invitation <Arr /></a>
           <p className="nb-legal">{DISCLAIMER}</p>
         </div></section>

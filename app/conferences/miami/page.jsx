@@ -6,7 +6,7 @@ import InviteForm from '@/components/conf/InviteForm';
 import DinnerLoop from '@/components/conf/DinnerLoop';
 import Partner from '@/components/conf/Partner';
 import {
-  FLAGSHIP as F, HERO_VIDEO, FORMAT, AUDIENCE, JOURNEY, ACTS, KINDS, TEAM,
+  FLAGSHIP as F, HERO_VIDEO, FORMAT, JOURNEY, ACTS, KINDS, TEAM,
   PAST, PAST_SPEAKERS, NETWORK, RECENT_DINNERS, FAQ, DISCLAIMER,
 } from '@/data/conferences';
 import '../../conferences.css';
@@ -21,8 +21,18 @@ export const metadata = {
 const Arr = ({ c = 'arr' }) => <svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
 const actMeta = (a) => {
   const m = a.items.reduce((s, x) => s + x[1], 0);
-  return a.items.length > 1 ? `${a.items.length} sessions · ${m} min` : `${KINDS[a.items[0][2]]} · ${m} min`;
+  return a.items.length > 1 ? `${a.items.length} sessions · ${m} min` : `1 session · ${m} min`;
 };
+// a session line says its kind and length once; food and networking titles already say what they are
+const kindLine = (k, m) => (k === 'food' || k === 'net' ? null : `${KINDS[k]} · ${m} min${k === 'panel' ? ' + Q&A' : ''}`);
+const text = (p) => p.replace(/^\d+ min( plus Q&A)?\. /, '');
+// line icons for the team roles: production, moderators, media, guest relations
+const ICONS = [
+  <svg key="p" viewBox="0 0 24 24"><path d="M4 8h16v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" /><path d="m4 8 2.5-4h3L7 8m4.5 0L14 4h3l-2.5 4" /></svg>,
+  <svg key="m" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" /></svg>,
+  <svg key="c" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2.5h7L17 8h3v11H4z" /><circle cx="12" cy="13" r="3.5" /></svg>,
+  <svg key="g" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5" /><path d="m9.5 12 1.8 1.8 3.4-3.6M11 18.5h2" /></svg>,
+];
 const GALLERY = [0, 3, 4, 2, 8].map((i) => PAST.gallery[i]);
 
 export default function MiamiA() {
@@ -61,7 +71,6 @@ export default function MiamiA() {
             <div className="why-tx">
               <h2 className="h2 cf-h2s rv d1">The format.<span>5 things that define the evening.</span></h2>
               <p className="lead rv d2">Future Builders by Legends, Dubai, November 2025, is the format we bring to Miami: a stage program, portfolio showcases and open networking, for investors only.</p>
-              <ul className="cf-pills rv d3">{AUDIENCE.map((a) => <li key={a}>{a}</li>)}</ul>
             </div>
           </div>
           <ol className="cf-fc">
@@ -71,7 +80,6 @@ export default function MiamiA() {
                   <b>{n}</b>
                   <h3>{h}</h3>
                   <p>{p}</p>
-                  <i className="cf-fc-more" aria-hidden="true" />
                 </div>
               </li>
             ))}
@@ -104,10 +112,10 @@ export default function MiamiA() {
                     <details key={t} className={'cf-ag-i rv k-' + k}>
                       <summary>
                         <time>{t}</time>
-                        <span className="cf-ag-b"><em>{KINDS[k]} · {m} min</em><h4>{h}</h4></span>
+                        <span className="cf-ag-b">{kindLine(k, m) && <em>{kindLine(k, m)}</em>}<h4>{h}</h4></span>
                         <i className="cf-plus" aria-hidden="true" />
                       </summary>
-                      <p>{p}</p>
+                      <p>{text(p)}</p>
                     </details>
                   ))}
                 </div>
@@ -126,9 +134,26 @@ export default function MiamiA() {
             <ul className="cf-pstats rv d1">{PAST.stats.map(([n, t]) => <li key={t}><b>{n}</b>{t}</li>)}</ul>
           </div>
           <div className="cf-mosaic">{GALLERY.map((g, i) => <figure key={g.img} className={'rv d' + (i % 4)}><img src={g.img} alt={g.caption} loading="lazy" />{i === 0 && <span className="cf-ph-date">Dubai<em>November 2025</em></span>}</figure>)}</div>
-          <div className="cf-team rv">
-            <div><h3>The team behind the evening.</h3><p>A dedicated team handles every detail, so speakers and guests can focus on their sessions and conversations.</p></div>
-            <ul>{TEAM.map(([h, p]) => <li key={h}><b>{h}</b>{p}</li>)}</ul>
+          <p className="cf-pnote rv">{PAST.note}</p>
+          <div className="cf-crew">
+            <div className="cf-crew-h rv">
+              <h3>The team behind the evening.</h3>
+              <p>A dedicated team handles every detail, so you can focus entirely on your session and conversations.</p>
+            </div>
+            <div className="cf-crew-grid">
+              <figure className="cf-founder rv">
+                <figcaption><span>{TEAM[0][0]}</span><b>Yanis Chkhatval</b><p>{TEAM[0][1]}</p></figcaption>
+                <img src="/brand/yanis.webp" alt="Yanis Chkhatval, founder of Legends" loading="lazy" />
+              </figure>
+              <ul className="cf-roles">
+                {TEAM.slice(1).map(([h, p], i) => (
+                  <li key={h} className="rv" style={{ transitionDelay: i * 0.08 + 's' }}>
+                    <span className="cf-ico" aria-hidden="true">{ICONS[i]}</span>
+                    <b>{h}</b><p>{p}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div></section>
 
@@ -196,7 +221,7 @@ export default function MiamiA() {
         {/* ===== Closing ===== */}
         <section className="sec" style={{ paddingTop: 0 }}><div className="wrap">
           <div className="close3 rv">
-            <div><h2>February 2027, Miami.</h2><p>4:00 pm to 10:00 pm. Up to 100 investors, 10 speakers, 2 keynotes, 2 panel discussions, portfolio showcases, food, drinks and open networking.</p></div>
+            <div><h2>February 2027, Miami.</h2><p>Preliminary. The exact date and the venue are being finalized and will be confirmed, together with the full speaker lineup, by 30 December 2026. 4:00 pm to 10:00 pm. Up to 100 investors, 10 speakers, 2 keynotes, 2 panel discussions, portfolio showcases, food, drinks and open networking.</p></div>
             <a className="btn gold big" href="#apply">Request an invitation <Arr /></a>
           </div>
           <p className="cf-legal">{DISCLAIMER}</p>
