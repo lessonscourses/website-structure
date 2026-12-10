@@ -45,7 +45,7 @@ export default function MiamiA() {
           <div className="eh-city" data-drift aria-hidden="true">{Array.from({ length: 6 }, () => 'MIAMI').join(' · ')} ·</div>
           <div className="wrap eh-in">
             <p className="cf-when rv"><b>Miami</b><i />{F.when}<i />Investors only</p>
-            <h1 className="eh-h rv d1"><b>Legends Flagship Miami.</b><br /><span>An exclusive investor evening.</span></h1>
+            <h1 className="eh-h rv d1"><b>Legends Flagship Miami</b><br /><span>An exclusive investor evening</span></h1>
             <p className="eh-lead rv d2">{F.lead}</p>
             <a className="btn gold big rv d3" href="#apply">Request an invitation <Arr /></a>
             <p className="eh-note rv d3">{F.note}</p>
@@ -63,7 +63,7 @@ export default function MiamiA() {
           <div className="why">
             <div className="why-pics rv"><img src="/conferences/panel.jpg" alt="Panel, Future Builders by Legends, Dubai" /><img src="/conferences/networking.jpg" alt="Networking, Future Builders by Legends, Dubai" /></div>
             <div className="why-tx">
-              <h2 className="h2 cf-h2s rv d1">The format.<span>5 things that define the evening.</span></h2>
+              <h2 className="h2 cf-h2s rv d1">The format<span>5 things that define the evening</span></h2>
               <p className="lead rv d2">Future Builders by Legends, Dubai, November 2025, is the format we bring to Miami: a stage program, portfolio showcases and open networking, for investors only.</p>
             </div>
           </div>
@@ -84,7 +84,7 @@ export default function MiamiA() {
         <section className="sec" id="guests" style={{ paddingTop: 0 }}><div className="wrap">
           <div className="cf-who rv">
             <div>
-              <h2 className="h2">Every seat is reviewed.</h2>
+              <h2 className="h2">Every seat is reviewed</h2>
               <p className="lead">Guests are curated through Legends10 dinners and vetted directly by the founders, so everyone at the evening is there to invest, not to sell.</p>
             </div>
           </div>
@@ -122,16 +122,16 @@ export default function MiamiA() {
         <section className="sec cf-prev" id="previous"><div className="wrap">
           <div className="cf-prev-h">
             <div className="sec-head rv" style={{ marginBottom: 0 }}>
-              <h2 className="h2 cf-h2s">How it went last time.<span>{PAST.name} · {PAST.where}</span></h2>
+              <h2 className="h2 cf-h2s">How it went last time<span>{PAST.name}</span></h2>
               <p className="lead">{PAST.text}</p>
+              <ul className="cf-pstats">{PAST.stats.map(([n, t]) => <li key={t}><b>{n}</b>{t}</li>)}</ul>
             </div>
-            <ul className="cf-pstats rv d1">{PAST.stats.map(([n, t]) => <li key={t}><b>{n}</b>{t}</li>)}</ul>
           </div>
           <div className="cf-mosaic">{GALLERY.map((g, i) => <figure key={g.img} className={'rv d' + (i % 4)}><img src={g.img} alt={g.caption} loading="lazy" />{i === 0 && <span className="cf-ph-date">Dubai<em>November 2025</em></span>}</figure>)}</div>
           <p className="cf-pnote rv">{PAST.note}</p>
           <div className="cf-crew">
             <div className="cf-crew-h rv">
-              <h3>The team behind the evening.</h3>
+              <h3>The team behind the evening</h3>
               <p>A dedicated team handles every detail, so you can focus entirely on your session and conversations.</p>
             </div>
             <div className="cf-crew-grid">
@@ -174,7 +174,7 @@ export default function MiamiA() {
           <div className="inv-card rv">
             <h2>100 seats, each one personally confirmed</h2>
             <p>The goal is not to fill the seats. It is to make every one of them worth taking.</p>
-            <div className="cf-tables" aria-hidden="true">{[0, 1, 2, 3].map((t) => <div key={t} style={{ '--t': t }}><SeatTable /></div>)}</div>
+            <div className="cf-table1" aria-hidden="true"><SeatTable /></div>
             <figure className="inv-q">
               <blockquote>“Every deal I regret started with the wrong introduction. Every deal I’m proud of started with the right one.”</blockquote>
               <figcaption><img src="/brand/yanis.webp" alt="Yanis Chkhatval" /><span><b>Yanis Chkhatval</b>Private investor and entrepreneur, founder of Legends</span></figcaption>
@@ -189,7 +189,7 @@ export default function MiamiA() {
         {/* ===== What Legends is ===== */}
         <section className="cf-net"><div className="wrap">
           <div className="cf-net-h">
-            <h2 className="h2 rv">A private investors network.</h2>
+            <h2 className="h2 rv">A private investors network</h2>
             <p className="lead rv d1">Investors only, by approval. Investors meet in person, city by city, at Legends10 dinners for 10. The Miami flagship brings up to 100 of them together for the first time.</p>
           </div>
           <ul className="cf-big rv">{NETWORK.stats.map(([n, t]) => <li key={t}><b>{n}</b>{t}</li>)}</ul>
@@ -215,7 +215,7 @@ export default function MiamiA() {
         {/* ===== Closing ===== */}
         <section className="sec" style={{ paddingTop: 0 }}><div className="wrap">
           <div className="close3 rv">
-            <div><h2>February 2027, Miami.</h2><p>Preliminary. The exact date and the venue are being finalized and will be confirmed, together with the full speaker lineup, by 30 December 2026. 4:00 pm to 10:00 pm. Up to 100 investors, 10 speakers, 2 keynotes, 2 panel discussions, portfolio showcases, food, drinks and open networking.</p></div>
+            <div><h2>February 2027, Miami</h2><p>Preliminary. The exact date and the venue are being finalized and will be confirmed, together with the full speaker lineup, by 30 December 2026. 4:00 pm to 10:00 pm. Up to 100 investors, 10 speakers, 2 keynotes, 2 panel discussions, portfolio showcases, food, drinks and open networking.</p></div>
             <a className="btn gold big" href="#apply">Request an invitation <Arr /></a>
           </div>
           <p className="cf-legal">{DISCLAIMER}</p>
