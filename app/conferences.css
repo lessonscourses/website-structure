@@ -111,7 +111,7 @@
 .cfh-feat:hover{transform:translateY(-4px);border-color:rgba(197,153,58,.5)}
 .cfh-img{position:relative;min-height:clamp(300px,32vw,440px);background:var(--night)}
 .cfh-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.cfh-img em{position:absolute;left:18px;top:18px;padding:7px 14px;border-radius:999px;background:var(--gold);color:#17130c;font-style:normal;font-size:12.5px;font-weight:600}
+.cfh-sub{margin-top:12px;font-size:19px;font-weight:500;letter-spacing:-.01em;color:var(--ink-2)}
 .cfh-tx{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(28px,3.4vw,48px)}
 .cfh-when{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d)}
 .cfh-tx h3{margin-top:14px;font-size:clamp(52px,6vw,88px);font-weight:700;letter-spacing:-.045em;line-height:.92}
@@ -368,3 +368,15 @@
 .cf-founder figcaption{z-index:1;max-width:100%}
 .cf-founder figcaption p{max-width:300px}
 .cf-founder img{right:-18%;height:90%}
+
+/* --- round 8 --- */
+.cf-ag-i p{padding-left:126px}
+@media (max-width:760px){.cf-ag-i p{padding-left:18px}}
+.cf-founder img{right:-8%;bottom:-9%;height:100%}
+/* previous event: text left, facts as wide horizontal cards right */
+.cf-prev-h{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center}
+.cf-facts{list-style:none;display:grid;gap:10px}
+.cf-facts li{display:flex;align-items:center;gap:22px;padding:20px 26px;border-radius:22px;background:#fdfcf8;border:1px solid var(--line)}
+.cf-facts b{flex:none;min-width:120px;font-size:clamp(36px,3.4vw,50px);font-weight:700;letter-spacing:-.04em;line-height:1;color:var(--ink)}
+.cf-facts span{font-size:16px;font-weight:500;line-height:1.35;color:var(--ink-2)}
+@media (max-width:900px){.cf-prev-h{grid-template-columns:1fr}}

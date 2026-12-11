@@ -134,7 +134,7 @@ export default function MiamiNight() {
             <h2 className="nb-h2 rv d1">100 seats<br /><span>Each one confirmed personally</span></h2>
             <ol className="nb-steps rv d2"><li><b>01</b>Request</li><li><b>02</b>Short call</li><li><b>03</b>Seat confirmed</li><li><b>04</b>Date & venue shared</li></ol>
           </div>
-          <div className="nb-form rv d1"><InviteForm event="flagship-miami-2027-b" roles={['Attend', 'Speak', 'Showcase a company']} /></div>
+          <div className="nb-form"><InviteForm event="flagship-miami-2027-b" roles={['Attend', 'Speak', 'Showcase a company']} /></div>
         </div></section>
 
         {/* ===== FAQ ===== */}

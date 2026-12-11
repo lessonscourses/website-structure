@@ -6,6 +6,7 @@ import InviteForm from '@/components/conf/InviteForm';
 import DinnerLoop from '@/components/conf/DinnerLoop';
 import Partner from '@/components/conf/Partner';
 import { TEAM_ICONS } from '@/components/conf/TeamIcons';
+import Gallery from '@/components/conf/Gallery';
 import {
   FLAGSHIP as F, HERO_VIDEO, FORMAT, JOURNEY, ACTS, KINDS, TEAM,
   PAST, PAST_SPEAKERS, NETWORK, RECENT_DINNERS, FAQ, DISCLAIMER,
@@ -27,7 +28,7 @@ const actMeta = (a) => {
 // a session line says its kind and length once; food and networking titles already say what they are
 const kindLine = (k, m) => (k === 'food' || k === 'net' ? null : `${KINDS[k]} · ${m} min${k === 'panel' ? ' + Q&A' : ''}`);
 const text = (p) => p.replace(/^\d+ min( plus Q&A)?\. /, '');
-const GALLERY = [0, 3, 4, 2, 8].map((i) => PAST.gallery[i]);
+const GALLERY = [0, 3, 4, 2, 8, 5, 6, 1, 7].map((i) => PAST.gallery[i]);
 
 export default function MiamiA() {
   return (
@@ -122,12 +123,12 @@ export default function MiamiA() {
         <section className="sec cf-prev" id="previous"><div className="wrap">
           <div className="cf-prev-h">
             <div className="sec-head rv" style={{ marginBottom: 0 }}>
-              <h2 className="h2 cf-h2s">How it went last time<span>{PAST.name}</span></h2>
+              <h2 className="h2 cf-h2s">How it went last time<span>{PAST.name} · {PAST.where}</span></h2>
               <p className="lead">{PAST.text}</p>
-              <ul className="cf-pstats">{PAST.stats.map(([n, t]) => <li key={t}><b>{n}</b>{t}</li>)}</ul>
             </div>
+            <ul className="cf-facts rv d1">{PAST.stats.map(([n, t]) => <li key={t}><b>{n}</b><span>{t}</span></li>)}</ul>
           </div>
-          <div className="cf-mosaic">{GALLERY.map((g, i) => <figure key={g.img} className={'rv d' + (i % 4)}><img src={g.img} alt={g.caption} loading="lazy" />{i === 0 && <span className="cf-ph-date">Dubai<em>November 2025</em></span>}</figure>)}</div>
+          <Gallery items={GALLERY} />
           <p className="cf-pnote rv">{PAST.note}</p>
           <div className="cf-crew">
             <div className="cf-crew-h rv">
