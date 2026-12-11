@@ -33,7 +33,7 @@ export default function MiamiNight() {
           <div className="nb-bg" aria-hidden="true"><video autoPlay muted loop playsInline preload="auto" poster={F.hero}><source src={HERO_VIDEO} type="video/mp4" /></video><i /></div>
           <div className="wrap cb-wrap"><Crumbs dark items={[['Conferences', '/conferences'], ['Miami']]} /></div>
           <div className="wrap nb-hero-in">
-            <p className="nb-when rv">Legends Flagship<i />{F.when} (TBC)<i />By invitation</p>
+            <p className="nb-when rv">Legends Flagship<i />{F.when}<i />By invitation</p>
             <h1 className="nb-word rv d1" aria-label="Miami">MIAMI</h1>
             <p className="nb-lead rv d2">Exclusive investor evening · 4:00 pm to 10:00 pm</p>
             <div className="nb-cta rv d3"><a className="btn gold big" href="#apply">Request an invitation <Arr /></a><a className="nb-link" href="#format">See the format <Arr c="" /></a></div>

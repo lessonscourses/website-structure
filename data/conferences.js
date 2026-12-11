@@ -12,7 +12,7 @@ export const FLAGSHIP = {
   name: 'Legends Flagship Miami',
   city: 'Miami',
   when: 'February 17, 2027',
-  kicker: 'Miami · February 17, 2027 (TBC) · Investors only',
+  kicker: 'Miami · February 17, 2027 · Investors only',
   format: 'Exclusive investor evening',
   hours: '4:00 pm to 10:00 pm',
   lead: 'An invite-only evening for up to 100 active investors. 10 speakers, 2 keynotes and 2 panel discussions, alongside portfolio showcases where investors present the companies they have backed. Food, drinks and open networking.',
@@ -157,7 +157,7 @@ export const OUTCOMES = [
 
 export const FAQ = [
   ['Who can attend?', 'Investors only: general partners, venture partners, family offices and private investors. Guests are curated through Legends10 dinners and vetted directly by the founders. Every seat is reviewed.'],
-  ['When exactly is it?', 'Tentatively February 17, 2027 in Miami, 4:00 pm to 10:00 pm. The exact date and the venue will be confirmed, together with the full speaker lineup, by 30 December 2026.'],
+  ['When exactly is it?', 'February 17, 2027 in Miami, 4:00 pm to 10:00 pm. The exact date and the venue will be confirmed, together with the full speaker lineup, by 30 December 2026.'],
   ['Can I speak?', 'Yes. A keynote or a seat on a panel discussion: 15-minute keynotes and 30-minute moderated panel discussions, 4 panelists each, including Q&A. Leave a request and we will get back to you within 2 business days with your proposed slot and panel lineup.'],
   ['Can I present a company from my portfolio?', '6 investors take the stage for 7 minutes each to present a standout company from their own portfolio: their investment thesis and what the company needs now, whether co-investors, customers or expertise.'],
   ['Is it filmed?', 'Yes. Speaker sessions are professionally filmed and edited into ready-to-share clips, plus a full photo set.'],

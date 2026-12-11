@@ -17,7 +17,7 @@ import '../../conferences.css';
 // outcomes band, tables + form) so it reads as the same site. Content: data/conferences.js.
 export const metadata = {
   title: 'Legends Flagship Miami 2027 - Conferences',
-  description: 'An invite-only evening for up to 100 active investors in Miami, tentatively February 17, 2027. Keynotes, panel discussions, portfolio showcases and open networking.',
+  description: 'An invite-only evening for up to 100 active investors in Miami, February 17, 2027. Keynotes, panel discussions, portfolio showcases and open networking.',
 };
 
 const Arr = ({ c = 'arr' }) => <svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
@@ -45,7 +45,7 @@ export default function MiamiA() {
           </div>
           <div className="eh-city" data-drift aria-hidden="true">{Array.from({ length: 6 }, () => 'MIAMI').join(' · ')} ·</div>
           <div className="wrap eh-in">
-            <p className="cf-when rv"><b>Miami</b><i />{F.when} (TBC)<i />Investors only</p>
+            <p className="cf-when rv"><b>Miami</b><i />{F.when}<i />Investors only</p>
             <h1 className="eh-h rv d1"><b>Legends Flagship Miami</b><br /><span>An exclusive investor evening</span></h1>
             <p className="eh-lead rv d2">{F.lead}</p>
             <a className="btn gold big rv d3" href="#apply">Request an invitation <Arr /></a>
@@ -155,7 +155,7 @@ export default function MiamiA() {
         {/* ===== Speakers ===== */}
         <section className="sec" id="speakers"><div className="wrap">
           <div className="sec-head rv"><h2 className="h2">Who spoke at Future Builders</h2><p className="lead">Speakers and special guests, Dubai 2025. The full Miami speaker lineup will be confirmed by 30 December 2026.</p></div>
-          <ul className="cf-spk">
+          <ul className="cf-spk" data-carousel>
             {PAST_SPEAKERS.map((s, i) => (
               <li key={s.name} className={'rv d' + (i % 5)}>
                 <span className="cf-spk-ph"><img src={s.img} alt={s.name} loading="lazy" /></span>
@@ -163,6 +163,11 @@ export default function MiamiA() {
               </li>
             ))}
           </ul>
+          <div className="cf-spk-nav">
+            <div className="cf-track"><i data-carousel-bar /></div>
+            <button type="button" data-carousel-step="-1" aria-label="Previous speakers"><Arr /></button>
+            <button type="button" data-carousel-step="1" aria-label="Next speakers"><Arr /></button>
+          </div>
         </div></section>
 
         {/* ===== Speaker partnership ===== */}

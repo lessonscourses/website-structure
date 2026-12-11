@@ -381,3 +381,21 @@
 .cf-facts span{font-size:17px;color:var(--ink-2)}
 @media(max-width:600px){.cf-facts li{grid-template-columns:120px 1fr;padding:12px 0}.cf-facts b{font-size:44px}}
 @media (max-width:900px){.cf-prev-h{grid-template-columns:1fr}}
+
+/* round 9: mobile */
+.cf-spk-nav{display:none}
+@media (max-width:900px){.cf-crew-grid{grid-template-columns:1fr}.cf-founder{min-height:460px}.cf-founder img{right:-4%;bottom:-6%;height:96%}}
+@media (max-width:560px){.cf-founder{min-height:440px}.cf-founder img{right:-22%;height:88%;bottom:-4%}}
+@media (max-width:760px){
+  .cf-spk{scroll-padding-left:var(--gut)}
+  .cf-spk li{flex:0 0 66%}
+  .cf-spk-nav{display:flex;align-items:center;gap:10px;margin-top:22px}
+  .cf-spk-nav .cf-track{flex:1;margin:0 8px 0 0;background:rgba(33,29,22,.12)}
+  .cf-spk-nav .cf-track i{background:var(--gold-d)}
+  .cf-spk-nav button{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(33,29,22,.18);background:#fff;color:var(--ink);cursor:pointer}
+  .cf-spk-nav button svg{width:18px;height:18px}
+  .cf-spk-nav button:first-of-type svg{transform:rotate(180deg)}
+  .cf-ag-act header small{display:none}
+  .cf .eh-h{font-size:30px}
+  .cf-when{font-size:13px;letter-spacing:.08em;gap:4px 10px;margin-bottom:16px}
+}
