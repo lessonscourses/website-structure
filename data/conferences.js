@@ -11,8 +11,8 @@ export const FLAGSHIP = {
   slug: 'miami-2027',
   name: 'Legends Flagship Miami',
   city: 'Miami',
-  when: 'February 2027',
-  kicker: 'Miami · February 2027 · Investors only',
+  when: 'February 17, 2027',
+  kicker: 'Miami · February 17, 2027 (TBC) · Investors only',
   format: 'Exclusive investor evening',
   hours: '4:00 pm to 10:00 pm',
   lead: 'An invite-only evening for up to 100 active investors. 10 speakers, 2 keynotes and 2 panel discussions, alongside portfolio showcases where investors present the companies they have backed. Food, drinks and open networking.',
@@ -143,9 +143,9 @@ export const STAGE = [
 export const AUDIENCE = ['General partners', 'Family offices', 'Allocators', 'Private investors', 'Vetted guests only'];
 
 export const JOURNEY = [
-  ['Before', 'Guest profiles in the Legends app: roles, mandates, check sizes and deal interests.'],
-  ['On the night', '10 speakers, 6 portfolio showcases, two rounds of food and an open bar until 10 pm.'],
-  ['After', 'Intro requests routed through the app to anyone you want to follow up with.'],
+  ['On arrival', 'Check in via the Legends app, which opens live attendee profiles, investment mandates and deal interests.'],
+  ['On the night', 'The Legends team facilitates targeted introductions powered by in-app matching.'],
+  ['After', 'Follow-ups and intro requests are routed directly via the Legends app.'],
 ];
 
 export const OUTCOMES = [
@@ -156,12 +156,11 @@ export const OUTCOMES = [
 ];
 
 export const FAQ = [
-  ['Who can attend?', 'Active investors only: general partners, venture partners, family offices, allocators and private investors. Every seat is reviewed and confirmed personally.'],
-  ['When exactly is it?', 'February 2027 in Miami, 4:00 pm to 10:00 pm. The exact date and the venue will be confirmed by 30 December 2026 and shared with confirmed guests.'],
-  ['Can I speak?', 'Yes. A 15-minute keynote or a seat on a panel. Leave a request in the form and say you would like to speak. We reply within 2 business days.'],
-  ['Can I present a company from my portfolio?', '6 investors present for 7 minutes each: the thesis and what the company needs now, whether co-investors, customers or expertise.'],
-  ['What happens after I apply?', 'Personal review, a short call if needed, then seat confirmation. Venue details follow once the date is locked.'],
-  ['Is it filmed?', 'Sessions on stage are filmed and photographed. The networking is private.'],
+  ['Who can attend?', 'Investors only: general partners, venture partners, family offices and private investors. Guests are curated through Legends10 dinners and vetted directly by the founders. Every seat is reviewed.'],
+  ['When exactly is it?', 'Tentatively February 17, 2027 in Miami, 4:00 pm to 10:00 pm. The exact date and the venue will be confirmed, together with the full speaker lineup, by 30 December 2026.'],
+  ['Can I speak?', 'Yes. A keynote or a seat on a panel discussion: 15-minute keynotes and 30-minute moderated panel discussions, 4 panelists each, including Q&A. Leave a request and we will get back to you within 2 business days with your proposed slot and panel lineup.'],
+  ['Can I present a company from my portfolio?', '6 investors take the stage for 7 minutes each to present a standout company from their own portfolio: their investment thesis and what the company needs now, whether co-investors, customers or expertise.'],
+  ['Is it filmed?', 'Yes. Speaker sessions are professionally filmed and edited into ready-to-share clips, plus a full photo set.'],
 ];
 
 // ===== Hub (/conferences) =====
