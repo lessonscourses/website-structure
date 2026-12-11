@@ -1,0 +1,22 @@
+/* Photo mosaic + lightbox (components/conf/Gallery.jsx) */
+.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:clamp(180px,17vw,250px) clamp(180px,17vw,250px);gap:12px}
+.pg-i{position:relative;padding:0;border:0;border-radius:24px;overflow:hidden;background:var(--sand,#e9dfcc);cursor:zoom-in}
+.pg-i:first-child{grid-column:span 2;grid-row:span 2}
+.pg-i img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.pg-i:hover img{transform:scale(1.05)}
+.pg-more{position:absolute;inset:0;display:grid;place-items:center;background:rgba(18,14,9,.55);color:#fff;font-size:clamp(28px,2.6vw,40px);font-weight:700;letter-spacing:-.03em}
+.pg-lb{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:clamp(16px,4vw,64px);background:rgba(10,8,5,.94);animation:pgIn .3s ease}
+.pg-lb img{max-width:100%;max-height:100%;border-radius:12px;object-fit:contain;animation:pgImg .4s cubic-bezier(.2,.8,.2,1)}
+.pg-x,.pg-nav{position:absolute;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:#fff;font-size:20px;cursor:pointer;transition:background .2s,border-color .2s}
+.pg-x:hover,.pg-nav:hover{background:var(--gold,#c5993a);border-color:var(--gold,#c5993a)}
+.pg-x{top:20px;right:20px;font-size:26px}
+.pg-nav{top:50%;transform:translateY(-50%)}
+.pg-nav.prev{left:20px}.pg-nav.next{right:20px}
+.pg-count{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:14px;color:rgba(255,255,255,.7)}
+@keyframes pgIn{from{opacity:0}}
+@keyframes pgImg{from{opacity:0;transform:scale(.97)}}
+@media (max-width:760px){
+  .pg{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:160px}
+  .pg-i:first-child{grid-column:span 2;grid-row:span 2}
+  .pg-nav{top:auto;bottom:16px;transform:none;width:46px;height:46px}
+}

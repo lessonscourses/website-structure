@@ -23,10 +23,11 @@ export default function ConferencesHub() {
         </div>
 
         <a className="cfh-feat rv" href="/conferences/miami">
-          <span className="cfh-img"><img src={F.hero} alt="Future Builders by Legends, the format we bring to Miami" /><em>Flagship · first</em></span>
+          <span className="cfh-img"><img src={F.hero} alt="Future Builders by Legends, the format we bring to Miami" /></span>
           <span className="cfh-tx">
             <span className="cfh-when">{F.when} · 4-10 pm</span>
             <h3>Miami</h3>
+            <span className="cfh-sub">The first Legends Flagship</span>
             <p>An invite-only evening for up to 100 active investors. 10 speakers, 2 keynotes, 2 panels and 6 portfolio showcases.</p>
             <ul className="ev-meta"><li>100 investors</li><li>10 speakers</li><li>By invitation</li></ul>
             <span className="btn gold big">View the conference <Arr /></span>
