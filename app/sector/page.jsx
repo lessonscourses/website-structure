@@ -19,7 +19,7 @@ export default function Sector() {
         <div className="ev-grid ev-all">
           {events.map((e, i) => <div key={e.slug} className={'rv d' + (i % 4)}><EventCard e={{ ...e, sub: `${e.sector.name} · with ${e.fund.name}` }} /></div>)}
         </div>
-        <div className="past-h rv"><h3>Past</h3></div>
+        <div className="past-h rv"><h3>Past events</h3></div>
         <PastList items={SECTOR_PAST} kind="Invest Sector" />
       </div></section>
       <Footer />

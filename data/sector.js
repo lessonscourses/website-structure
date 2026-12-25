@@ -30,8 +30,8 @@ export const SECTOR_EVENTS = [
     slug: 'newyork140127', city: 'New York', day: 14, dow: 'Thu', month: 'January', year: 2027, iso: '2027-01-14',
     img: `${PB}/pbc_1687431684/3ekp0dcj4zcu2hv/legends_new_york_12_01_l1xlmkhvhb.webp`,
     video: `${PB}/pbc_1321337024/rtp08meg2xtt0oh/hero_new_york_vtov57g064.mp4`,
-    // TODO: role and photo of Alex Berg from The Mars Fund deck
-    guest: { name: 'Alex Berg', role: 'The Mars Fund', photo: null },
+    // TODO: role and photo of Alex Burg from The Mars Fund deck
+    guest: { name: 'Alex Burg', role: 'The Mars Fund', photo: null },
   },
   {
     slug: 'boston270127', city: 'Boston', day: 27, dow: 'Wed', month: 'January', year: 2027, iso: '2027-01-27',
@@ -52,7 +52,14 @@ export const sectorUpcoming = (now = new Date()) => SECTOR_EVENTS.filter((e) => 
 const R = `${PB}/pbc_1321337024`;
 export const PROOF = {
   text: 'Up to 10 guests, so every investor talks to every other investor.',
-  funds: ['InCred Global Wealth', 'Parkway Venture Capital', 'Begin Capital', 'BitBull Capital'],
+  // Logos of funds whose investors came to past dinners. Put the files in public/funds/ and set logo, e.g. '/funds/incred.svg'.
+  // Until a logo is set, the name is shown as a wordmark in the same running line.
+  funds: [
+    { name: 'InCred Global Wealth', logo: null },
+    { name: 'Parkway Venture Capital', logo: null },
+    { name: 'Begin Capital', logo: null },
+    { name: 'BitBull Capital', logo: null },
+  ],
   video: `${R}/fvf81wi3z8yyqoc/dinner_highlights_52qlnbx1om.mp4`,
   poster: `${R}/ibqif2nbm23j36g/dinner_highlights_poster_fz0fx8gdum.jpg`,
   photos: [
