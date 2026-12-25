@@ -1,8 +1,8 @@
 import Header from '@/components/Header';
 import PageHero from '@/components/PageHero';
 import Footer from '@/components/Footer';
-import { EventCard } from '@/components/Cards';
-import { sectorUpcoming, SPACE, MARS_FUND } from '@/data/sector';
+import { EventCard, PastList } from '@/components/Cards';
+import { sectorUpcoming, SECTOR_PAST } from '@/data/sector';
 import '../sector.css';
 
 const LEAD = 'Private dinners for up to 10 investors around one sector, with a special guest who is the expert at the table. Networking first, then an expert view you will not get from a report.';
@@ -15,13 +15,12 @@ export default function Sector() {
       <Header />
       <PageHero crumbs={[['Invest Sector']]} word="SPACE ECONOMY · NEW YORK · BOSTON ·" title={<>Invest <em>Sector</em></>} lead={LEAD} />
       <section className="sec ev-sec" id="dinners" style={{ paddingTop: 0 }}><div className="wrap">
-        <div className="sec-head rv">
-          <h2 className="h2">{SPACE.title}</h2>
-          <p className="lead">{SPACE.lead} With {MARS_FUND.name} as special guest.</p>
-        </div>
+        <div className="past-h rv" style={{ marginTop: 0 }}><h3>Upcoming</h3></div>
         <div className="ev-grid ev-all">
           {events.map((e, i) => <div key={e.slug} className={'rv d' + (i % 4)}><EventCard e={{ ...e, sub: `${e.sector.name} · with ${e.fund.name}` }} /></div>)}
         </div>
+        <div className="past-h rv"><h3>Past</h3></div>
+        <PastList items={SECTOR_PAST} kind="Invest Sector" />
       </div></section>
       <Footer />
     </>

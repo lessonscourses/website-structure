@@ -64,3 +64,8 @@ export const PROOF = {
   // TODO: short quotes from past guests (name, role, one line each). The block shows them once this list is filled.
   quotes: [],
 };
+
+// TEMPORARY example card for the "Past" block on /sector until the first sector dinner has happened. Replace with real past dinners.
+export const SECTOR_PAST = [
+  { url: '/sector', img: PROOF.photos[0], label: 'Example', title: 'Investing in AI infrastructure', speaker: 'Special guest', role: 'Name to be added', date: 'Example card' },
+];
