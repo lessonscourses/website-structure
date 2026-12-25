@@ -17,7 +17,6 @@ export const SPACE = {
     ['9%', 'average yearly growth to 2035, faster than global GDP'],
   ],
   source: 'Sources: Space Foundation, The Space Report 2026; World Economic Forum and McKinsey, Space: The $1.8 Trillion Opportunity (2024).',
-  areas: ['Satellites and data', 'Launch', 'Earth observation', 'Defense and security', 'In-space infrastructure'],
 };
 
 // The fund that joins as special guest. TODO: confirm the description and add the logo from the fund's deck.
