@@ -67,7 +67,7 @@ function LiveArt() {
 export function Formats({ title = 'One network. Three ways in.', sub = '260+ investors. $10B+ in total capital.' }) {
   const F = [
     ['01', 'Legends10', 'In person, city by city', '/events', '/gallery/evening-1.jpg'],
-    ['02', 'Online', 'Legends Online10, InvestHack', '/events/online', 'live'],
+    ['02', 'InvestHack', 'Live interviews with investors', '/events/online', 'live'],
     ['03', 'AI platform', 'Matches and introductions', '/ai-platform', null],
   ];
   return (

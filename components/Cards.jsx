@@ -9,7 +9,7 @@ export function EventCard({ e, next = false }) {
       {e.img && <span className="ev-img"><img src={e.img} alt="" loading="lazy" /></span>}
       <span className="ev-d plain"><b>{e.day}</b><span>{e.month.slice(0, 3)}, {e.dow}</span></span>
       <h3>{e.city}</h3>
-      <p>{e.week} week</p>
+      <p>{e.sub || `${e.week} week`}</p>
       <ul className="ev-meta"><li>{e.time}</li><li>{e.seats} investors</li></ul>
       <span className="ev-go">View the dinner <Arr /></span>
     </a>
@@ -169,11 +169,11 @@ export function EssayTile({ e, big = false }) {
 }
 
 // Shown when no session or dinner is open
-export function NoEvents() {
+export function NoEvents({ what = 'sessions' }) {
   return (
     <div className="noev rv">
       <h3>No public events open right now</h3>
-      <p>New sessions are announced regularly. To hear about the next one first, <button type="button" data-open="apply">apply to join</button>.</p>
+      <p>New {what} are announced regularly. To hear about the next one first, <button type="button" data-open="apply">apply to join</button>.</p>
     </div>
   );
 }

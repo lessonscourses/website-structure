@@ -16,7 +16,7 @@ import '../../conferences.css';
 // Miami flagship, version A: built on the Legends10 dinner-page blocks (video hero, fact strip,
 // outcomes band, tables + form) so it reads as the same site. Content: data/conferences.js.
 export const metadata = {
-  title: 'Legends Flagship Miami 2027 - Conferences',
+  title: 'Legends Flagship Miami 2027 - Flagship',
   description: 'An invite-only evening for up to 100 active investors in Miami, February 17, 2027. Keynotes, panel discussions, portfolio showcases and open networking.',
 };
 
@@ -38,7 +38,7 @@ export default function MiamiA() {
       <div className="evp cf">
         {/* ===== Hero: the highlights film on black ===== */}
         <section className="eh">
-          <div className="wrap cb-wrap"><Crumbs dark items={[['Conferences', '/conferences'], ['Miami']]} /></div>
+          <div className="wrap cb-wrap"><Crumbs dark items={[['Flagship', '/conferences'], ['Miami']]} /></div>
           <div className="eh-bg" aria-hidden="true">
             <video autoPlay muted loop playsInline preload="auto" poster={F.hero}><source src={HERO_VIDEO} type="video/mp4" /></video>
             <i className="eh-shade" />
