@@ -61,8 +61,8 @@ export default async function SectorDinner({ params }) {
         <div className="eh-city" data-drift aria-hidden="true">{Array.from({ length: 6 }, () => 'SPACE').join(' · ')} ·</div>
         <div className="wrap eh-in">
           <p className="eh-when rv">{e.city} · {DAY[e.dow]}, {e.month} {e.day} · 7–10 PM · By application</p>
-          <h1 className="eh-h rv d1"><b>{S.title}.</b><br /><span>A private dinner in {e.city}.</span></h1>
-          <p className="eh-lead rv d2">Up to 10 vetted investors and {F.name} as special guest and expert at the table. One sector, one evening, dinner on us.</p>
+          <h1 className="eh-h rv d1"><b>{S.title}.</b></h1>
+          <p className="eh-lead rv d2">A private investor dinner in {e.city} with {F.name} as special guest. Up to 10 vetted investors, dinner on us.</p>
           <a className="btn gold big rv d3" href="#apply">Apply for a seat <Arr /></a>
           <p className="eh-note rv d3">Every seat goes through a short call.</p>
         </div>
@@ -84,11 +84,6 @@ export default async function SectorDinner({ params }) {
         <div className="sx-g-tx">
           <h2 className="h2 rv">Special guest and expert at the table</h2>
           <p className="lead rv d1">{G.name ? `${G.name} joins` : `${F.name} joins`} as the special guest. {F.name} is {F.text.charAt(0).toLowerCase() + F.text.slice(1)} {G.name ? 'He leads' : 'Our guest leads'} the conversation on {S.short.toLowerCase()}: where the capital is going, what is investable today and how investors get exposure.</p>
-          <ul className="sx-g-pts rv d2">
-            <li><b>Networking first</b><span>No stage and no pitch. The moderator brings the expert in at the right moment.</span></li>
-            <li><b>Ask anything</b><span>Ten investors around one table, so every question gets a real answer.</span></li>
-            <li><b>Meet in person</b><span>Stay in touch after dinner, only where both sides want to.</span></li>
-          </ul>
         </div>
       </div></section>
 
@@ -99,7 +94,6 @@ export default async function SectorDinner({ params }) {
           <p className="lead rv d1">{S.lead}</p>
         </div>
         <ul className="sx-stats">{S.stats.map(([n, t], i) => <li key={t} className={'rv d' + i}><b>{n}</b><span>{t}</span></li>)}</ul>
-        <ul className="sx-areas rv">{S.areas.map((a) => <li key={a}>{a}</li>)}</ul>
         <p className="sx-src rv">{S.source}</p>
       </div></section>
 
@@ -147,23 +141,20 @@ export default async function SectorDinner({ params }) {
       </div></section>
 
       {/* ===== 5. Every guest is reviewed personally ===== */}
-      <section className="oc-band"><div className="wrap sx-rev">
-        <div>
-          <h2 className="h2 rv">Every guest is reviewed personally</h2>
-          <p className="lead rv d1">We speak with every investor before confirming a seat, so everyone at the table is there to invest, not to sell. We ask each one about 2027: are they allocating capital next year, and are they open to venture funds and to space. Legends is a private network of 260+ vetted investors with $36B+ in capital and an average ticket over $1M. We take no fees on deals.</p>
-        </div>
-        <ul className="oc-list rv d1">
-          <li><b>Before</b><span>Guest profiles before you arrive: roles, focus, check sizes.</span></li>
-          <li><b>During</b><span>Short intros, the expert’s view, open conversation.</span></li>
-          <li><b>After</b><span>Intros to anyone you want to follow up with.</span></li>
-        </ul>
+      <section className="sec" id="reviewed"><div className="wrap">
+        <div className="sec-head rv"><h2 className="h2">Every guest is reviewed personally</h2><p className="lead">We speak with every investor before confirming a seat, so everyone at the table is there to invest, not to sell.</p></div>
+        <ol className="sx-rev">
+          {[['Before', 'Guest profiles before you arrive: roles, focus, check sizes.'], ['During', 'Short intros, the expert’s view, open conversation.'], ['After', 'Intros to anyone you want to follow up with.']].map(([h, p], i) => <li key={h} className={'rv d' + i}><b>{String(i + 1).padStart(2, '0')}</b><h3>{h}</h3><p>{p}</p></li>)}
+        </ol>
       </div></section>
 
-      {/* ===== 6. What investors come for / who you'll meet ===== */}
-      <section className="sec" style={{ paddingTop: 'clamp(70px,8vw,120px)' }}><div className="wrap">
-        <div className="sec-head rv"><h2 className="h2">What investors come for</h2></div>
-        <div className="tables4">{COME.map(([h, p], i) => <div key={h} className={'tbl rv d' + i}><h3>{h}</h3><p>{p}</p></div>)}</div>
-        <div className="sec-head rv" style={{ marginTop: 'clamp(70px,8vw,110px)' }}><h2 className="h2">Who you’ll meet</h2><p className="lead">Investors only. No brokers, no service providers, nobody pitching you. People who have walked the same journey.</p></div>
+      {/* ===== 6. What investors come for (list) / who you'll meet (cards) ===== */}
+      <section className="oc-band"><div className="wrap sx-come">
+        <h2 className="h2 rv">What investors come for</h2>
+        <dl className="rv d1">{COME.map(([h, p]) => <div key={h}><dt>{h}</dt><dd>{p}</dd></div>)}</dl>
+      </div></section>
+      <section className="sec"><div className="wrap">
+        <div className="sec-head rv"><h2 className="h2">Who you’ll meet</h2><p className="lead">Investors only. No brokers, no service providers, nobody pitching you. People who have walked the same journey.</p></div>
         <div className="tables4">{GUESTS.map(([h, p], i) => <div key={h} className={'tbl rv d' + i}><h3>{h}</h3><p>{p}</p></div>)}</div>
       </div></section>
 

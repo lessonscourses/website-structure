@@ -22,11 +22,6 @@ export default function Sector() {
         <div className="ev-grid ev-all">
           {events.map((e, i) => <div key={e.slug} className={'rv d' + (i % 4)}><EventCard e={{ ...e, sub: `${e.sector.name} · with ${e.fund.name}` }} /></div>)}
         </div>
-        <ul className="sx-how rv">
-          <li><b>01</b><span><strong>One sector</strong>Every dinner is built around one topic, so the right investors are at the table.</span></li>
-          <li><b>02</b><span><strong>A special guest</strong>An expert in the sector leads the conversation. No stage, no pitch.</span></li>
-          <li><b>03</b><span><strong>Up to 10 investors</strong>Every guest is reviewed personally. Dinner is on us.</span></li>
-        </ul>
       </div></section>
       <Footer />
     </>
