@@ -6,7 +6,7 @@ import { FLAGSHIP as F, MIAMI_VERSIONS, PLANNED, PAST } from '@/data/conferences
 import '../conferences.css';
 
 // Conferences hub: Legends flagship evenings (up to 100 investors), laid out like the Legends10 page.
-export const metadata = { title: 'Conferences - Legends', description: 'Legends flagship evenings: up to 100 investors, keynotes, panels and portfolio showcases. Invitation only.' };
+export const metadata = { title: 'Flagship - Legends', description: 'Legends flagship evenings: up to 100 investors, keynotes, panels and portfolio showcases. Invitation only.' };
 
 const Arr = ({ c = 'arr' }) => <svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
 
@@ -14,7 +14,7 @@ export default function ConferencesHub() {
   return (
     <>
       <Header />
-      <PageHero crumbs={[['Conferences']]} word="MIAMI · NEW YORK · LOS ANGELES · LONDON · MONACO ·" title={<>Legends<em>Flagship</em></>} lead="Up to 100 investors. One evening. Keynotes, panels and portfolio showcases, then open networking with investors at your level." />
+      <PageHero crumbs={[['Flagship']]} word="MIAMI · NEW YORK · LOS ANGELES · LONDON · MONACO ·" title={<>Legends<em>Flagship</em></>} lead="Up to 100 investors. One evening. Keynotes, panels and portfolio showcases, then open networking with investors at your level." />
 
       <section className="sec ev-sec" id="upcoming" style={{ paddingTop: 0 }}><div className="wrap">
         <div className="sec-head rv">

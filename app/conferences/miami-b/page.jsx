@@ -14,7 +14,7 @@ import '../../conferences-x.css';
 
 // Miami flagship, version B "Night": dark and cinematic. The evening as five acts you swipe through,
 // speakers as a moving strip, the seating as a floor plan. Content: data/conferences.js.
-export const metadata = { title: 'Legends Flagship Miami 2027 (B) - Conferences', description: 'One night in Miami for 100 investors. Invitation only.' };
+export const metadata = { title: 'Legends Flagship Miami 2027 (B) - Flagship', description: 'One night in Miami for 100 investors. Invitation only.' };
 
 const Arr = ({ c = 'arr' }) => <svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
 
@@ -31,7 +31,7 @@ export default function MiamiNight() {
         {/* ===== Hero: film + the city as a wordmark ===== */}
         <section className="nb-hero">
           <div className="nb-bg" aria-hidden="true"><video autoPlay muted loop playsInline preload="auto" poster={F.hero}><source src={HERO_VIDEO} type="video/mp4" /></video><i /></div>
-          <div className="wrap cb-wrap"><Crumbs dark items={[['Conferences', '/conferences'], ['Miami']]} /></div>
+          <div className="wrap cb-wrap"><Crumbs dark items={[['Flagship', '/conferences'], ['Miami']]} /></div>
           <div className="wrap nb-hero-in">
             <p className="nb-when rv">Legends Flagship<i />{F.when}<i />By invitation</p>
             <h1 className="nb-word rv d1" aria-label="Miami">MIAMI</h1>

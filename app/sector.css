@@ -1,0 +1,73 @@
+/* Invest Sector: list page and dinner template. Reuses the Legends10 dinner blocks (.evp, .eh, .tk2, .inv2, .eve, .mgal, .fq). */
+
+/* hero image when there is no city film */
+.sx .eh-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sx .eh-h b{display:inline-block;max-width:15ch}
+.evp.sx .eh{padding-bottom:clamp(170px,20vh,230px)!important}
+.evp.sx .eh-city{top:auto!important;bottom:clamp(28px,4vh,48px)!important}
+
+/* fact strip with five items */
+.sx-tk dl{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width:980px){.sx-tk dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 2. special guest */
+.sx-guest{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,80px);align-items:center}
+.sx-g-ph{position:relative;margin:0;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:radial-gradient(70% 70% at 80% 85%,rgba(226,190,112,.5),transparent 70%),linear-gradient(160deg,#2b2417,#15120d);color:#fff}
+.sx-g-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sx-g-ph.empty>span{position:absolute;left:0;right:0;top:42%;transform:translateY(-50%);text-align:center;font-size:clamp(30px,3vw,42px);font-weight:700;letter-spacing:-.03em;color:rgba(232,205,142,.9)}
+.sx-g-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,14,9,.9) 0%,transparent 45%)}
+.sx-g-ph figcaption{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:clamp(24px,2.6vw,32px)}
+.sx-g-ph figcaption b{display:block;font-size:clamp(26px,2.4vw,32px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.sx-g-ph figcaption em{display:block;margin-top:8px;font-style:normal;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-hi)}
+.sx-g-tx .lead{margin-top:18px}
+.sx-g-pts{list-style:none;display:grid;gap:0;margin-top:30px;border-top:1px solid var(--line)}
+.sx-g-pts li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.sx-g-pts b{font-size:17px;font-weight:700;letter-spacing:-.015em}
+.sx-g-pts span{font-size:15.5px;line-height:1.55;color:var(--ink-2)}
+@media (max-width:900px){.sx-guest{grid-template-columns:1fr}.sx-g-ph{aspect-ratio:auto;min-height:420px}}
+@media (max-width:560px){.sx-g-pts li{grid-template-columns:1fr;gap:4px}}
+
+/* 3. the sector, on dark */
+.sx-topic{background:var(--night);color:#fff;padding:clamp(80px,8vw,120px) 0}
+.sx-t-h{max-width:760px}
+.sx-topic .lead{margin-top:18px;color:rgba(255,255,255,.72)}
+.sx-stats{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(40px,5vw,64px);border-top:1px solid rgba(226,190,112,.22)}
+.sx-stats li{padding:28px 0 0}
+.sx-stats li+li{padding-left:clamp(20px,3vw,44px);border-left:1px solid rgba(226,190,112,.22)}
+.sx-stats b{display:block;font-size:clamp(56px,6.4vw,96px);font-weight:700;letter-spacing:-.05em;line-height:.9;color:var(--gold-lt)}
+.sx-stats span{display:block;margin-top:14px;max-width:260px;font-size:16px;line-height:1.5;color:rgba(255,255,255,.72)}
+.sx-areas{list-style:none;display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:clamp(40px,4vw,56px);font-size:16px;font-weight:500;color:#fff}
+.sx-areas li{display:flex;align-items:center;gap:10px}
+.sx-areas li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.sx-src{margin-top:26px;font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.45)}
+@media (max-width:760px){.sx-stats{grid-template-columns:1fr}.sx-stats li+li{padding-left:0;border-left:0}.sx-stats li{padding:22px 0;border-bottom:1px solid rgba(226,190,112,.22)}.sx-stats b{font-size:60px}}
+
+/* dinners since 2025: past guests and quotes */
+.sx-funds{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 28px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.sx-funds>span{font-size:14px;font-weight:600;color:var(--ink-3)}
+.sx-funds ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 32px}
+.sx-funds li{font-size:clamp(18px,1.6vw,22px);font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.sx-quotes{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.sx-quotes li{padding:24px;border-radius:24px;background:#fdfcf8;border:1px solid var(--line)}
+.sx-quotes blockquote{font-size:16px;line-height:1.55}
+.sx-quotes span{display:block;margin-top:14px;font-size:13.5px;color:var(--ink-3)}
+.sx-quotes span b{display:block;font-size:15px;color:var(--ink)}
+@media (max-width:900px){.sx-quotes{grid-template-columns:1fr}}
+
+/* form: the two qualification questions */
+.sx .af-field select{width:100%;font:400 15px var(--font);color:var(--ink);background:#fff;border:1px solid rgba(197,153,58,.35);border-radius:14px;padding:14px 16px;outline:none;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold-d) 50%),linear-gradient(135deg,var(--gold-d) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.sx .af-field select:focus{border-color:var(--gold)}
+
+/* 5. reviewed personally */
+.sx-rev{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.sx-rev .lead{margin-top:18px}
+@media (max-width:900px){.sx-rev{grid-template-columns:1fr}}
+
+/* list page: how it works */
+.sx-how{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:clamp(48px,5vw,72px);padding-top:24px;border-top:1px solid var(--line)}
+.sx-how li{display:flex;gap:16px}
+.sx-how b{flex:none;font-size:14px;font-weight:700;color:var(--gold-d)}
+.sx-how span{font-size:15px;line-height:1.55;color:var(--ink-2)}
+.sx-how strong{display:block;margin-bottom:4px;font-size:18px;color:var(--ink);letter-spacing:-.02em}
+@media (max-width:760px){.sx-how{grid-template-columns:1fr}}
+@media (max-width:980px){.sx-tk dl>div:last-child{display:none}}
