@@ -94,3 +94,6 @@
 .mgal.mgal-v .ph:nth-of-type(2){grid-area:a}.mgal.mgal-v .ph:nth-of-type(3){grid-area:b}.mgal.mgal-v .ph:nth-of-type(4){grid-area:c}.mgal.mgal-v .ph:nth-of-type(5){grid-area:d}
 .mgal.mgal-v .play{left:12px;right:12px;bottom:12px;justify-content:flex-start;font-size:13px}
 @media (max-width:980px){.mgal.mgal-v{grid-template-columns:1fr 1fr;grid-template-rows:170px 170px 170px;grid-template-areas:"v a" "v b" "c d"}.mgal.mgal-v .v{min-height:0}.mgal.mgal-v .play{right:auto;padding:6px;font-size:0;gap:0}}
+.sx-g-li{position:absolute;left:20px;bottom:20px;z-index:2;display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.08);color:var(--ink);font-size:15px;font-weight:600;text-decoration:none;transition:box-shadow .2s}
+.sx-g-li svg{color:#0A66C2;flex:none}
+.sx-g-li:hover{box-shadow:0 10px 28px rgba(0,0,0,.14)}
