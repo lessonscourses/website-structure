@@ -79,13 +79,13 @@ export default async function SectorDinner({ params }) {
 
       {/* ===== 2. Special guest and expert at the table ===== */}
       <section className="sec" id="guest"><div className="wrap">
-        <h2 className="sx-g-h rv">Special guest</h2>
         <div className="sx-guest">
           <figure className={'sx-g-ph rv' + (G.photo ? '' : ' empty')}>
             {G.photo ? <img src={G.photo} alt={G.name} /> : <span>{F.name}</span>}
           </figure>
           <div className="sx-g-tx">
-            <h3 className="sx-g-name rv">{G.name || F.name}</h3>
+            <p className="sx-g-k rv">Special guest</p>
+            <h2 className="sx-g-name rv">{G.name || F.name}</h2>
             <p className="sx-g-role rv d1">{G.name ? G.role : 'Name to be announced'}</p>
             {(G.bio || [`${F.name} is ${F.text.charAt(0).toLowerCase() + F.text.slice(1)}`]).map((t) => <p key={t} className="lead rv d1">{t}</p>)}
             <img className="sx-g-logo rv d2" src="/funds/the-mars-fund.png" alt={F.name} />
