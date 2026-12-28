@@ -93,14 +93,14 @@ export const PROOF = {
     { name: 'Koru Capital', logo: '/funds/koru-capital.png', h: 38 },
     { name: 'The Mars Fund', logo: '/funds/the-mars-fund.png', h: 50 },
   ],
-  // Highlights film and photos from Legends10 dinners (supplied 28 Dec). The bottom-left photo stays from PocketBase.
+  // Highlights film (supplied 28 Dec); photos are the inner event photos already on the site. The bottom-left one is unchanged.
   video: '/sector/dinners/legends10-dinners.mp4',
   poster: '/sector/dinners/legends10-dinners-poster.jpg',
   photos: [
-    '/sector/dinners/dinner-1.jpg',
-    '/sector/dinners/dinner-2.jpg',
+    `${PB}/pbc_1687431684/85konsn1ndx1qby/legends_new_york_recap_dinner_table_3tktd2csag.jpg`,
+    `${PB}/pbc_1687431684/8lw7inxjgqnigsq/photo_2026_11_19_12_18_20_ezu1umilrm.jpg`,
     `${R}/j5ysar1xh9ugwyz/dinner_gallery_3_v1qn83k1rg.jpg`,
-    '/sector/dinners/dinner-4.jpg',
+    `${PB}/pbc_1687431684/8lw7inxjgqnigsq/photo_2026_11_19_12_19_46_8j1lpl1j5c.jpg`,
   ],
   // TODO: short quotes from past guests (name, role, one line each). The block shows them once this list is filled.
   quotes: [],

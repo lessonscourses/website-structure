@@ -20,9 +20,11 @@ export async function generateMetadata({ params }) {
 
 const Arr = ({ c = 'arr' }) => <svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
 const DAY = { Mon: 'Mon', Tue: 'Tue', Wed: 'Wed', Thu: 'Thu', Fri: 'Fri' };
-const COME = [['Sector insight', 'A first-hand view of where capital in the space economy is going.'], ['Deal flow', 'Deals that never reach the open market.'], ['Co-investment', 'Co-investors who follow the same sector.'], ['Peers', 'Investors at your level, in the cities you work in.']];
-// Photos from other Legends10 dinners (Singapore, Dubai, Miami, New York), not the ones in the "since 2025" gallery
-const GUESTS = [['Family offices', 'Principals and investment teams. Direct deals, funds, private markets.', '/conferences/dinner-singapore.jpg'], ['CIOs & institutions', 'Allocators of institutional capital.', '/conferences/dinner-dubai.jpg'], ['GPs & LPs', 'GPs and the LPs backing them.', 'https://pb.legends.app/api/files/pbc_1687431684/8lw7inxjgqnigsq/miami_dinner_site_150kb_eph1ng9gmf.jpg'], ['Private investors', 'Investing their own capital, directly.', '/conferences/dinner-new-york.jpg']];
+// Third value: the outlined word shown behind each reason
+const COME = [['Sector insight', 'A first-hand view of where capital in the space economy is going.', 'Insight'], ['Deal flow', 'Deals that never reach the open market.', 'Deals'], ['Co-investment', 'Co-investors who follow the same sector.', 'Co-invest'], ['Peers', 'Investors at your level, in the cities you work in.', 'Peers']];
+// Inner photos from other Legends10 dinners on the site (Singapore, Dubai 14 and 15 Oct, Miami), not covers and not the ones in the "since 2025" gallery
+const EVP = 'https://pb.legends.app/api/files/pbc_1687431684';
+const GUESTS = [['Family offices', 'Principals and investment teams. Direct deals, funds, private markets.', `${EVP}/sxxpr1szvneou6e/legends_singapore_08_october_gallery_01_emvzsmot6a.jpg`], ['CIOs & institutions', 'Allocators of institutional capital.', `${EVP}/00ygzgeuzspeeth/legends_dubai_14_october_gallery_01_0ufybsm4jq.jpg`], ['GPs & LPs', 'GPs and the LPs backing them.', `${EVP}/4xvld6gamcf7g7u/legends_dubai_15_october_gallery_01_71ws7sa0un.jpg`], ['Private investors', 'Investing their own capital, directly.', `${EVP}/8lw7inxjgqnigsq/image_1795082310500_wottknfaip.jpg`]];
 
 export default async function SectorDinner({ params }) {
   const ev = sectorEvent((await params).slug);
@@ -158,10 +160,10 @@ export default async function SectorDinner({ params }) {
         </ol>
       </div></section>
 
-      {/* ===== 6. What investors come for (cream cards) / who you'll meet (photo cards) ===== */}
+      {/* ===== 6. What investors come for (2x2 grid, outlined word behind each reason) / who you'll meet (photo cards) ===== */}
       <section className="sec" style={{ paddingTop: 0 }}><div className="wrap">
         <div className="sec-head rv"><h2 className="h2">What investors come for</h2></div>
-        <div className="sx-come2">{COME.map(([h, p], i) => <div key={h} className={'rv d' + i}><b>{String(i + 1).padStart(2, '0')}</b><h3>{h}</h3><p>{p}</p></div>)}</div>
+        <div className="sx-come2">{COME.map(([h, p, w], i) => <div key={h} className={'rv d' + i}><span aria-hidden="true">{w}</span><h3>{h}</h3><p>{p}</p></div>)}</div>
       </div></section>
       <section className="sec" style={{ paddingTop: 0 }}><div className="wrap">
         <div className="sec-head rv"><h2 className="h2">Who you’ll meet</h2><p className="lead">Investors only. No brokers, no service providers, nobody pitching you.</p></div>
