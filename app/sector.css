@@ -64,9 +64,15 @@
 
 /* past guests: running line of fund logos, full width */
 .sx-logos{padding:0 0 clamp(40px,4vw,56px);margin-top:calc(-1*clamp(40px,4vw,64px));overflow:hidden}
-.sx-l-tx{font-size:15px;line-height:1.5;color:var(--ink-3);margin-bottom:clamp(14px,1.6vw,20px)}
-.sx-mq{padding:clamp(18px,2vw,26px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.sx-mq-t{display:flex;width:max-content;animation:sxMq 70s linear infinite}
+.sx-l-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(28px,3.4vw,48px)}
+.sx-l-h h3{font-size:clamp(26px,2.6vw,38px);font-weight:700;letter-spacing:-.03em;line-height:1.12;max-width:20ch}
+.sx-l-h blockquote{padding-left:clamp(20px,2vw,28px);border-left:2px solid var(--gold)}
+.sx-l-h blockquote p{font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:var(--ink)}
+.sx-l-h cite{display:block;margin-top:14px;font-style:normal;font-size:14px;color:var(--ink-3)}
+.sx-l-h cite b{display:block;font-size:15px;color:var(--ink)}
+@media (max-width:900px){.sx-l-h{grid-template-columns:1fr}}
+.sx-mq{padding:clamp(8px,1vw,14px) 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.sx-mq-t{display:flex;width:max-content;animation:sxMq 160s linear infinite}
 .sx-mq-t span{display:flex;align-items:center;justify-content:center;height:64px;padding:0 clamp(26px,3.2vw,52px)}
 .sx-mq-t img{width:auto;max-width:220px;object-fit:contain;opacity:.82;transition:opacity .3s}
 .sx-mq-t span:hover img{opacity:1}

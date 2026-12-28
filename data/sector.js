@@ -52,6 +52,9 @@ export const sectorUpcoming = (now = new Date()) => SECTOR_EVENTS.filter((e) => 
 const R = `${PB}/pbc_1321337024`;
 export const PROOF = {
   text: 'Up to 10 guests, so every investor talks to every other investor.',
+  // Guest from the London, 16 Nov 2026 recap video (london16_transcript.md). The name is unclear on the recording;
+  // the London guest list has Zafar Karim, Chair & CEO of Eight Peaks Group. TODO: confirm.
+  quote: { name: 'Zafar Karim', role: 'Chair & CEO, Eight Peaks Group · London, Nov 2026' },
   // Funds whose investors came to past Legends10 dinners (New York, London, Miami, Dubai). Black logos on transparent,
   // from the guest logo database; h is the display height in px so wide and square logos look the same size.
   funds: [
