@@ -10,16 +10,18 @@
 @media (max-width:980px){.sx-tk dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* 2. special guest */
-.sx-guest{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,80px);align-items:center}
+.sx-guest{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(32px,5vw,80px);align-items:center}
 .sx-g-ph{position:relative;margin:0;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:radial-gradient(70% 70% at 80% 85%,rgba(226,190,112,.5),transparent 70%),linear-gradient(160deg,#2b2417,#15120d);color:#fff}
-.sx-g-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sx-g-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.sx-g-ph:not(.empty){aspect-ratio:1/1}
 .sx-g-ph.empty>span{position:absolute;left:0;right:0;top:42%;transform:translateY(-50%);text-align:center;font-size:clamp(30px,3vw,42px);font-weight:700;letter-spacing:-.03em;color:rgba(232,205,142,.9)}
-.sx-g-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,14,9,.9) 0%,transparent 45%)}
-.sx-g-ph figcaption{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:clamp(24px,2.6vw,32px)}
-.sx-g-ph figcaption b{display:block;font-size:clamp(26px,2.4vw,32px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
-.sx-g-ph figcaption em{display:block;margin-top:8px;font-style:normal;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-hi)}
+.sx-g-k{font-size:15px;font-weight:600;color:var(--ink-3);margin-bottom:12px}
+.sx-g-role{margin-top:10px;font-size:clamp(17px,1.4vw,20px);font-weight:700;letter-spacing:-.01em;color:var(--ink)}
 .sx-g-tx .lead{margin-top:18px}
-@media (max-width:900px){.sx-guest{grid-template-columns:1fr}.sx-g-ph{aspect-ratio:auto;min-height:420px}}
+.sx-g-tx .lead+.lead{margin-top:12px}
+@media (max-width:900px){.sx-guest{grid-template-columns:1fr}.sx-g-ph.empty{aspect-ratio:auto;min-height:420px}.sx-g-ph:not(.empty){max-width:420px}}
+.sx-g-logo{display:block;height:40px;width:auto;margin-top:28px;opacity:.85}
+
 /* 3. the sector, on dark */
 .sx-topic{background:var(--night);color:#fff;padding:clamp(80px,8vw,120px) 0}
 .sx-t-h{max-width:760px}

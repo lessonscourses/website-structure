@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SeatTable from '@/components/SeatTable';
+import { assetUrl } from '@/lib/asset';
 import { SECTOR_EVENTS, sectorEvent, sectorUpcoming, PROOF } from '@/data/sector';
 import { PRIVACY_URL, TERMS_URL } from '@/data/links';
 import '../../sector.css';
@@ -23,8 +24,9 @@ const COME = [['Sector insight', 'A first-hand view of where capital in the spac
 const GUESTS = [['Family offices', 'Principals and investment teams. Direct deals, funds, private markets.'], ['CIOs & institutions', 'Allocators of institutional capital.'], ['GPs & LPs', 'GPs and the LPs backing them.'], ['Private investors', 'Investing their own capital, directly.']];
 
 export default async function SectorDinner({ params }) {
-  const e = sectorEvent((await params).slug);
-  if (!e) notFound();
+  const ev = sectorEvent((await params).slug);
+  if (!ev) notFound();
+  const e = { ...ev, video: (await assetUrl(ev.videoAsset)) || ev.video };
   const S = e.sector, G = e.guest, F = e.fund;
   const who = G.name ? `${G.name} of ${F.name}` : F.name;
   const others = sectorUpcoming().filter((x) => x.slug !== e.slug);
@@ -78,12 +80,14 @@ export default async function SectorDinner({ params }) {
       {/* ===== 2. Special guest and expert at the table ===== */}
       <section className="sec" id="guest"><div className="wrap sx-guest">
         <figure className={'sx-g-ph rv' + (G.photo ? '' : ' empty')}>
-          {G.photo ? <img src={G.photo} alt={G.name || F.name} /> : <span>{F.name}</span>}
-          <figcaption><b>{G.name || 'Special guest'}</b><em>{G.name ? G.role : `${F.name} · name to be announced`}</em></figcaption>
+          {G.photo ? <img src={G.photo} alt={G.name} /> : <span>{F.name}</span>}
         </figure>
         <div className="sx-g-tx">
-          <h2 className="h2 rv">Special guest and expert at the table</h2>
-          <p className="lead rv d1">{G.name ? `${G.name} joins` : `${F.name} joins`} as the special guest. {F.name} is {F.text.charAt(0).toLowerCase() + F.text.slice(1)} {G.name ? 'He leads' : 'Our guest leads'} the conversation on {S.short.toLowerCase()}: where the capital is going, what is investable today and how investors get exposure.</p>
+          <p className="sx-g-k rv">Special guest and expert at the table</p>
+          <h2 className="h2 rv">{G.name || F.name}</h2>
+          <p className="sx-g-role rv d1">{G.name ? G.role.split(',')[0] : 'Name to be announced'}</p>
+          <p className="lead rv d1">{G.bio || `${F.name} is ${F.text.charAt(0).toLowerCase() + F.text.slice(1)}`}</p>
+          <img className="sx-g-logo rv d2" src="/funds/the-mars-fund.png" alt={F.name} />
         </div>
       </div></section>
 
