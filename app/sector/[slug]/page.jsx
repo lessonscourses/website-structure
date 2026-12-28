@@ -22,9 +22,9 @@ const Arr = ({ c = 'arr' }) => <svg className={c} viewBox="0 0 24 24" fill="none
 const DAY = { Mon: 'Mon', Tue: 'Tue', Wed: 'Wed', Thu: 'Thu', Fri: 'Fri' };
 // Third value: the outlined word shown behind each reason
 const COME = [['Sector insight', 'A first-hand view of where capital in the space economy is going.', 'Insight'], ['Deal flow', 'Deals that never reach the open market.', 'Deals'], ['Co-investment', 'Co-investors who follow the same sector.', 'Co-invest'], ['Peers', 'Investors at your level, in the cities you work in.', 'Peers']];
-// Inner photos from other Legends10 dinners on the site (Singapore, Dubai 14 and 15 Oct, Miami), not covers and not the ones in the "since 2025" gallery
+// Inner photos from other Legends10 dinners on the site (Singapore, Dubai 14 and 15 Oct) and the New York dinner photo already in the repo, not covers and not the ones in the "since 2025" gallery
 const EVP = 'https://pb.legends.app/api/files/pbc_1687431684';
-const GUESTS = [['Family offices', 'Principals and investment teams. Direct deals, funds, private markets.', `${EVP}/sxxpr1szvneou6e/legends_singapore_08_october_gallery_01_emvzsmot6a.jpg`], ['CIOs & institutions', 'Allocators of institutional capital.', `${EVP}/00ygzgeuzspeeth/legends_dubai_14_october_gallery_01_0ufybsm4jq.jpg`], ['GPs & LPs', 'GPs and the LPs backing them.', `${EVP}/4xvld6gamcf7g7u/legends_dubai_15_october_gallery_01_71ws7sa0un.jpg`], ['Private investors', 'Investing their own capital, directly.', `${EVP}/8lw7inxjgqnigsq/image_1795082310500_wottknfaip.jpg`]];
+const GUESTS = [['Family offices', 'Principals and investment teams. Direct deals, funds, private markets.', `${EVP}/sxxpr1szvneou6e/legends_singapore_08_october_gallery_01_emvzsmot6a.jpg`], ['CIOs & institutions', 'Allocators of institutional capital.', `${EVP}/00ygzgeuzspeeth/legends_dubai_14_october_gallery_01_0ufybsm4jq.jpg`], ['GPs & LPs', 'GPs and the LPs backing them.', `${EVP}/4xvld6gamcf7g7u/legends_dubai_15_october_gallery_01_71ws7sa0un.jpg`], ['Private investors', 'Investing their own capital, directly.', '/conferences/dinner-new-york.jpg']];
 
 export default async function SectorDinner({ params }) {
   const ev = sectorEvent((await params).slug);
@@ -109,7 +109,7 @@ export default async function SectorDinner({ params }) {
 
       <section className="sec" id="dinners" style={{ paddingBottom: 0 }}><div className="wrap">
         <div className="sec-head rv"><h2 className="h2">Private investor dinners since 2025</h2><p className="lead">{PROOF.text}</p></div>
-        <div className="mgal rv">
+        <div className="mgal mgal-v rv">
           <div className="v"><video autoPlay muted loop playsInline poster={PROOF.poster}><source src={PROOF.video} type="video/mp4" /></video><span className="play"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z" /></svg></i>Watch the highlights</span></div>
           {PROOF.photos.map((p) => <div key={p} className="ph" style={{ backgroundImage: `url(${p})` }} />)}
         </div>
