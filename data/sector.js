@@ -100,7 +100,7 @@ export const PROOF = {
     `${PB}/pbc_1687431684/85konsn1ndx1qby/legends_new_york_recap_dinner_table_3tktd2csag.jpg`,
     `${PB}/pbc_1687431684/8ubdvd7qpaqo1lq/legends_new_york_03_december_dinner_fvf85ixgup.webp`,
     `${R}/j5ysar1xh9ugwyz/dinner_gallery_3_v1qn83k1rg.jpg`,
-    `${PB}/pbc_1687431684/0e71i1zual7ndhe/legends_dubai_dinner_photo_400kb_5unm1rf1de.jpg`,
+    `${PB}/pbc_1687431684/8lw7inxjgqnigsq/photo_2026_11_19_12_18_20_ezu1umilrm.jpg`,
   ],
   // TODO: short quotes from past guests (name, role, one line each). The block shows them once this list is filled.
   quotes: [],
