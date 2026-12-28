@@ -34,7 +34,7 @@ export const SECTOR_EVENTS = [
     video: `${PB}/pbc_1321337024/bbfxfpypxb161o6/legends_mars_detail_720p_762ejx3k9a.mp4`,
     // Role, bio and portrait from the New York, 3 Dec 2026 moderator brief (Alex was a guest there).
     guest: {
-      name: 'Alex Burg', role: 'Founder & Managing Partner, The Mars Fund', photo: '/sector/alex-burg.jpg',
+      name: 'Alex Burg', role: 'Founder & Managing Partner, The Mars Fund', photo: '/sector/alex-burg-cut.webp',
       bio: [
         'Alex founded The Mars Fund, a New York venture fund investing across the space industry with a focus on the Moon and Mars. Its first investment is Symphony Space, which is building a modular robotic space station.',
         'He came to investing as an engineer: nine years on NASA human spaceflight programmes at Bryce Space and Technology, and Senior Engineer at The Aerospace Corporation. At the dinner he shares where capital in space is going and what is investable today.',
