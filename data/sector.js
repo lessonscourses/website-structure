@@ -29,8 +29,8 @@ export const SECTOR_EVENTS = [
   {
     slug: 'newyork140127', city: 'New York', day: 14, dow: 'Thu', month: 'January', year: 2027, iso: '2027-01-14',
     img: `${PB}/pbc_1687431684/3ekp0dcj4zcu2hv/legends_new_york_12_01_l1xlmkhvhb.webp`,
-    // Hero film: the assets record with this slug (uploaded in the site admin). If the lookup fails, `video` below (the same file today) is used.
-    videoAsset: 'legends-mars-detail-720p',
+    // Hero film: the assets record with this slug (uploaded in the site admin). If the lookup fails, `video` below (the earlier detail cut) is used.
+    videoAsset: 'legends-mars-final-dissolve-720p',
     video: `${PB}/pbc_1321337024/bbfxfpypxb161o6/legends_mars_detail_720p_762ejx3k9a.mp4`,
     // Role, bio and portrait from the New York, 3 Dec 2026 moderator brief (Alex was a guest there).
     guest: {
