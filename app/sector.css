@@ -10,6 +10,9 @@
 .sx-guest{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:stretch}
 .sx-g-ph{position:relative;margin:0;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:radial-gradient(70% 70% at 80% 85%,rgba(226,190,112,.5),transparent 70%),linear-gradient(160deg,#2b2417,#15120d);color:#fff}
 .sx-g-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+/* Guest portrait is a cut-out on a transparent background: cream panel with a soft gold light behind the head, shoulders run to the panel edges */
+.sx-g-ph:not(.empty){background:radial-gradient(55% 45% at 50% 34%,rgba(226,190,112,.55),transparent 72%),linear-gradient(180deg,#FBF8F1,#EFE6D4)}
+.sx-g-ph:not(.empty) img{top:6%;bottom:auto;height:auto}
 .sx-g-ph:not(.empty){aspect-ratio:auto;min-height:520px;height:100%}
 .sx-g-ph.empty>span{position:absolute;left:0;right:0;top:42%;transform:translateY(-50%);text-align:center;font-size:clamp(30px,3vw,42px);font-weight:700;letter-spacing:-.03em;color:rgba(232,205,142,.9)}
 .sx-g-k{margin-bottom:10px;font-size:clamp(38px,3.8vw,58px);font-weight:700;line-height:1;letter-spacing:-.01em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.2px var(--gold)}
