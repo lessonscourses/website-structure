@@ -70,17 +70,20 @@
 @keyframes sxMq{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.sx-mq-t{animation:none}}
 @media (max-width:600px){.sx-mq-t span{height:50px;padding:0 22px}.sx-mq-t img{zoom:.72}}
-/* What investors come for: cream cards with gold numbers */
-.sx-come2{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.sx-come2>div{display:flex;flex-direction:column;min-height:240px;padding:28px 24px;border-radius:24px;background:linear-gradient(170deg,#fffdf7,#f6efe0);border:1px solid rgba(197,153,58,.28)}
-.sx-come2 b{font-size:15px;font-weight:700;color:var(--gold-d)}
-.sx-come2 h3{margin-top:auto;font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
-.sx-come2 p{margin-top:8px;font-size:15.5px;line-height:1.55;color:var(--ink-2)}
+/* What investors come for: 2x2 grid with thin cross lines, a pale outlined word behind each reason */
+.sx-come2{display:grid;grid-template-columns:1fr 1fr}
+.sx-come2>div{position:relative;overflow:hidden;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;padding:36px 44px 40px 0}
+.sx-come2>div:nth-child(even){padding-left:44px;padding-right:0;border-left:1px solid var(--line)}
+.sx-come2>div:nth-child(n+3){border-top:1px solid var(--line)}
+.sx-come2 span{position:absolute;right:0;top:6px;font-size:clamp(80px,8.4vw,128px);font-weight:700;letter-spacing:-.06em;line-height:1;white-space:nowrap;color:transparent;-webkit-text-stroke:1.2px rgba(197,153,58,.45)}
+.sx-come2 h3{position:relative;font-size:clamp(30px,2.8vw,42px);font-weight:700;letter-spacing:-.04em;line-height:1.05}
+.sx-come2 p{position:relative;margin-top:10px;max-width:460px;font-size:17px;line-height:1.55;color:var(--ink-2)}
 /* Who you'll meet: tall photo cards with a light text plate */
 .sx-who{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.sx-who>div{position:relative;height:460px;border-radius:24px;overflow:hidden;background:#efe6d4}
+.sx-who>div{position:relative;height:340px;border-radius:24px;overflow:hidden;background:#efe6d4}
 .sx-who img{display:block;width:100%;height:100%;object-fit:cover}
 .sx-who>div>div{position:absolute;left:10px;right:10px;bottom:10px;padding:18px 18px 20px;border-radius:16px;background:rgba(251,249,244,.95)}
 .sx-who h3{font-size:20px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
 .sx-who p{margin-top:6px;font-size:14.5px;line-height:1.5;color:var(--ink-2)}
-@media (max-width:900px){.sx-come2,.sx-who{grid-template-columns:1fr 1fr}.sx-come2>div{min-height:200px}.sx-who>div{height:340px}}
+@media (max-width:900px){.sx-who{grid-template-columns:1fr 1fr}.sx-who>div{height:300px}}
+@media (max-width:700px){.sx-come2{grid-template-columns:1fr}.sx-come2>div,.sx-come2>div:nth-child(even){min-height:190px;padding:28px 0;border-left:0}.sx-come2>div+div{border-top:1px solid var(--line)}.sx-come2 span{font-size:72px}.sx-come2 h3{font-size:28px}}
