@@ -21,7 +21,8 @@ export async function generateMetadata({ params }) {
 const Arr = ({ c = 'arr' }) => <svg className={c} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
 const DAY = { Mon: 'Mon', Tue: 'Tue', Wed: 'Wed', Thu: 'Thu', Fri: 'Fri' };
 const COME = [['Sector insight', 'A first-hand view of where capital in the space economy is going.'], ['Deal flow', 'Deals that never reach the open market.'], ['Co-investment', 'Co-investors who follow the same sector.'], ['Peers', 'Investors at your level, in the cities you work in.']];
-const GUESTS = [['Family offices', 'Principals and investment teams. Direct deals, funds, private markets.'], ['CIOs & institutions', 'Allocators of institutional capital.'], ['GPs & LPs', 'GPs and the LPs backing them.'], ['Private investors', 'Investing their own capital, directly.']];
+// Photos from other Legends10 dinners (Singapore, Dubai, Miami, New York), not the ones in the "since 2025" gallery
+const GUESTS = [['Family offices', 'Principals and investment teams. Direct deals, funds, private markets.', '/conferences/dinner-singapore.jpg'], ['CIOs & institutions', 'Allocators of institutional capital.', '/conferences/dinner-dubai.jpg'], ['GPs & LPs', 'GPs and the LPs backing them.', 'https://pb.legends.app/api/files/pbc_1687431684/8lw7inxjgqnigsq/miami_dinner_site_150kb_eph1ng9gmf.jpg'], ['Private investors', 'Investing their own capital, directly.', '/conferences/dinner-new-york.jpg']];
 
 export default async function SectorDinner({ params }) {
   const ev = sectorEvent((await params).slug);
@@ -157,14 +158,14 @@ export default async function SectorDinner({ params }) {
         </ol>
       </div></section>
 
-      {/* ===== 6. What investors come for (list) / who you'll meet (cards) ===== */}
-      <section className="oc-band"><div className="wrap sx-come">
-        <h2 className="h2 rv">What investors come for</h2>
-        <dl className="rv d1">{COME.map(([h, p]) => <div key={h}><dt>{h}</dt><dd>{p}</dd></div>)}</dl>
+      {/* ===== 6. What investors come for (cream cards) / who you'll meet (photo cards) ===== */}
+      <section className="sec" style={{ paddingTop: 0 }}><div className="wrap">
+        <div className="sec-head rv"><h2 className="h2">What investors come for</h2></div>
+        <div className="sx-come2">{COME.map(([h, p], i) => <div key={h} className={'rv d' + i}><b>{String(i + 1).padStart(2, '0')}</b><h3>{h}</h3><p>{p}</p></div>)}</div>
       </div></section>
-      <section className="sec"><div className="wrap">
-        <div className="sec-head rv"><h2 className="h2">Who you’ll meet</h2><p className="lead">Investors only. No brokers, no service providers, nobody pitching you. People who have walked the same journey.</p></div>
-        <div className="tables4">{GUESTS.map(([h, p], i) => <div key={h} className={'tbl rv d' + i}><h3>{h}</h3><p>{p}</p></div>)}</div>
+      <section className="sec" style={{ paddingTop: 0 }}><div className="wrap">
+        <div className="sec-head rv"><h2 className="h2">Who you’ll meet</h2><p className="lead">Investors only. No brokers, no service providers, nobody pitching you.</p></div>
+        <div className="sx-who">{GUESTS.map(([h, p, img], i) => <div key={h} className={'rv d' + i}><img src={img} alt="" loading="lazy" /><div><h3>{h}</h3><p>{p}</p></div></div>)}</div>
       </div></section>
 
       {/* ===== 7. How the evening runs ===== */}
