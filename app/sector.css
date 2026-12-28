@@ -24,10 +24,11 @@
 @media (max-width:900px){.sx-guest{grid-template-columns:1fr}.sx-g-ph.empty{aspect-ratio:auto;min-height:420px}.sx-g-ph:not(.empty){max-width:420px}}
 .sx-g-logo{display:block;align-self:flex-start;height:40px;width:auto;margin-top:28px;opacity:.85}
 .sx-g-facts{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:clamp(28px,3vw,44px)}
-.sx-g-facts li{padding:30px 26px;border-radius:24px;background:#fff;border:1px solid var(--line);min-height:200px;display:flex;flex-direction:column;justify-content:space-between}
-.sx-g-facts b{font-size:clamp(30px,2.8vw,42px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.sx-g-facts li{padding:30px 24px;border-radius:24px;background:#fff;border:1px solid var(--line);min-height:180px;display:flex;flex-direction:column;justify-content:space-between}
+.sx-g-facts b{font-size:28px;font-weight:700;letter-spacing:-.04em;line-height:1.05;white-space:nowrap}
 .sx-g-facts span{margin-top:18px;font-size:15.5px;line-height:1.5;color:var(--ink-2)}
-@media (max-width:900px){.sx-g-ph:not(.empty){min-height:0;aspect-ratio:1/1;height:auto}.sx-g-facts{grid-template-columns:1fr 1fr}.sx-g-facts li{padding:22px 18px;min-height:0}.sx-g-facts span{font-size:14.5px}}
+@media (max-width:1180px){.sx-g-facts b{font-size:22px}}
+@media (max-width:900px){.sx-g-ph:not(.empty){min-height:0;aspect-ratio:1/1;height:auto}.sx-g-facts{grid-template-columns:1fr 1fr}.sx-g-facts li{padding:22px 18px;min-height:0}.sx-g-facts span{font-size:14.5px}.sx-g-facts b{font-size:22px;white-space:normal}}
 /* 3. the sector, on dark */
 .sx-topic{background:var(--night);color:#fff;padding:clamp(80px,8vw,120px) 0}
 .sx-t-h{max-width:760px}
