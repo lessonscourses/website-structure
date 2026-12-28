@@ -87,3 +87,10 @@
 .sx-who p{margin-top:6px;font-size:14.5px;line-height:1.5;color:var(--ink-2)}
 @media (max-width:900px){.sx-who{grid-template-columns:1fr 1fr}.sx-who>div{height:300px}}
 @media (max-width:700px){.sx-come2{grid-template-columns:1fr}.sx-come2>div,.sx-come2>div:nth-child(even){min-height:190px;padding:28px 0;border-left:0}.sx-come2>div+div{border-top:1px solid var(--line)}.sx-come2 span{font-size:72px}.sx-come2 h3{font-size:28px}}
+/* Dinners gallery with a vertical (9:16) film: the film keeps its full frame so the names and subtitles in it stay visible.
+   Layout: [film A A B] / [film C D D] */
+.mgal.mgal-v{grid-template-columns:repeat(4,1fr);grid-template-rows:240px 240px;grid-template-areas:"v a a b" "v c d d"}
+.mgal.mgal-v .v{grid-column:auto;grid-row:auto;grid-area:v}
+.mgal.mgal-v .ph:nth-of-type(2){grid-area:a}.mgal.mgal-v .ph:nth-of-type(3){grid-area:b}.mgal.mgal-v .ph:nth-of-type(4){grid-area:c}.mgal.mgal-v .ph:nth-of-type(5){grid-area:d}
+.mgal.mgal-v .play{left:12px;right:12px;bottom:12px;justify-content:flex-start;font-size:13px}
+@media (max-width:980px){.mgal.mgal-v{grid-template-columns:1fr 1fr;grid-template-rows:170px 170px 170px;grid-template-areas:"v a" "v b" "c d"}.mgal.mgal-v .v{min-height:0}.mgal.mgal-v .play{right:auto;padding:6px;font-size:0;gap:0}}
