@@ -105,9 +105,9 @@ export default async function SectorDinner({ params }) {
         </div>
         {PROOF.quotes.length > 0 && <ul className="sx-quotes">{PROOF.quotes.map(([q, n, r]) => <li key={n} className="rv"><blockquote>“{q}”</blockquote><span><b>{n}</b>{r}</span></li>)}</ul>}
       </div></section>
-      <section className="sx-logos" aria-label="Funds whose investors have joined our dinners">
-        <p className="wrap">Investors from these funds have been at our table</p>
-        <div className="sx-mq"><div className="sx-mq-t">{Array.from({ length: 4 }, (_, k) => PROOF.funds.map((f) => <span key={k + f.name} aria-hidden={k > 0 || undefined}>{f.logo ? <img src={f.logo} alt={f.name} /> : <b>{f.name}</b>}</span>))}</div></div>
+      <section className="sx-logos" id="guests" aria-label="Funds whose investors have joined our dinners">
+        <p className="wrap sx-l-tx rv">Partners and principals from these funds and family offices have joined our dinners</p>
+        <div className="sx-mq"><div className="sx-mq-t">{[0, 1].map((k) => PROOF.funds.map((f) => <span key={k + f.name} aria-hidden={k > 0 || undefined}><img src={f.logo} alt={k ? '' : f.name} style={{ height: f.h }} loading="lazy" /></span>))}</div></div>
       </section>
 
       {/* ===== 4. Apply ===== */}

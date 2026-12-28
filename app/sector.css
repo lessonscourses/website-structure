@@ -63,15 +63,15 @@
 @media (max-width:980px){.sx-tk dl>div:last-child{display:none}}
 
 /* past guests: running line of fund logos, full width */
-.sx-logos{padding:clamp(36px,4vw,56px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
-.sx-logos>p{font-size:14px;font-weight:600;color:var(--ink-3);margin-bottom:clamp(20px,2.4vw,30px)}
-.sx-mq{-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.sx-mq-t{display:flex;width:max-content;animation:sxMq 40s linear infinite}
-.sx-mq-t span{display:flex;align-items:center;height:56px;padding:0 clamp(28px,3.6vw,56px)}
-.sx-mq-t img{height:40px;width:auto;max-width:200px;object-fit:contain;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
-.sx-mq-t span:hover img{filter:none;opacity:1}
-.sx-mq-t b{white-space:nowrap;font-size:clamp(24px,2.4vw,34px);font-weight:700;letter-spacing:-.035em;color:var(--ink);opacity:.8}
-.sx-logos:hover .sx-mq-t{animation-play-state:paused}
+.sx-logos{padding:0 0 clamp(40px,4vw,56px);margin-top:calc(-1*clamp(40px,4vw,64px));overflow:hidden}
+.sx-l-tx{font-size:15px;line-height:1.5;color:var(--ink-3);margin-bottom:clamp(14px,1.6vw,20px)}
+.sx-mq{padding:clamp(18px,2vw,26px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.sx-mq-t{display:flex;width:max-content;animation:sxMq 70s linear infinite}
+.sx-mq-t span{display:flex;align-items:center;justify-content:center;height:64px;padding:0 clamp(26px,3.2vw,52px)}
+.sx-mq-t img{width:auto;max-width:220px;object-fit:contain;opacity:.82;transition:opacity .3s}
+.sx-mq-t span:hover img{opacity:1}
+.sx-mq:hover .sx-mq-t{animation-play-state:paused}
 @keyframes sxMq{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.sx-mq-t{animation:none}}
-.sx-logos{margin-bottom:clamp(64px,7vw,110px)}
+.sx-logos{margin-bottom:clamp(32px,4vw,64px)}
+@media (max-width:600px){.sx-mq-t span{height:50px;padding:0 22px}.sx-mq-t img{zoom:.72}}
