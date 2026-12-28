@@ -15,7 +15,7 @@ export default function Sector() {
       <Header />
       <PageHero crumbs={[['Invest Sector']]} word="SPACE ECONOMY · NEW YORK · BOSTON ·" title={<>Invest <em>Sector</em></>} lead={LEAD} />
       <section className="sec ev-sec" id="dinners" style={{ paddingTop: 0 }}><div className="wrap">
-        <div className="past-h rv" style={{ marginTop: 0 }}><h3>Upcoming</h3></div>
+        <div className="past-h rv" style={{ marginTop: 0, paddingTop: 0, borderTop: 0 }}><h3>Upcoming</h3></div>
         <div className="ev-grid ev-all">
           {events.map((e, i) => <div key={e.slug} className={'rv d' + (i % 4)}><EventCard e={{ ...e, sub: `${e.sector.name} · with ${e.fund.name}` }} /></div>)}
         </div>

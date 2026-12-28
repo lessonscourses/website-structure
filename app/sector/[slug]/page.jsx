@@ -104,7 +104,7 @@ export default async function SectorDinner({ params }) {
         <p className="sx-src rv">{S.source}</p>
       </div></section>
 
-      <section className="sec" id="dinners"><div className="wrap">
+      <section className="sec" id="dinners" style={{ paddingBottom: 0 }}><div className="wrap">
         <div className="sec-head rv"><h2 className="h2">Private investor dinners since 2025</h2><p className="lead">{PROOF.text}</p></div>
         <div className="mgal rv">
           <div className="v"><video autoPlay muted loop playsInline poster={PROOF.poster}><source src={PROOF.video} type="video/mp4" /></video><span className="play"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z" /></svg></i>Watch the highlights</span></div>
@@ -113,7 +113,6 @@ export default async function SectorDinner({ params }) {
         {PROOF.quotes.length > 0 && <ul className="sx-quotes">{PROOF.quotes.map(([q, n, r]) => <li key={n} className="rv"><blockquote>“{q}”</blockquote><span><b>{n}</b>{r}</span></li>)}</ul>}
       </div></section>
       <section className="sx-logos" id="guests" aria-label="Funds whose investors have joined our dinners">
-        <p className="wrap sx-l-tx rv">Fund partners and family offices from these firms have already been at our table</p>
         <div className="sx-mq"><div className="sx-mq-t">{[0, 1].map((k) => PROOF.funds.map((f) => <span key={k + f.name} aria-hidden={k > 0 || undefined}><img src={f.logo} alt={k ? '' : f.name} style={{ height: f.h }} loading="lazy" /></span>))}</div></div>
       </section>
 
@@ -151,7 +150,7 @@ export default async function SectorDinner({ params }) {
       </div></section>
 
       {/* ===== 5. Every guest is reviewed personally ===== */}
-      <section className="sec" id="reviewed"><div className="wrap">
+      <section className="sec" id="reviewed" style={{ paddingTop: 0 }}><div className="wrap">
         <div className="sec-head rv"><h2 className="h2">Every guest is reviewed personally</h2><p className="lead">We speak with every investor before confirming a seat, so everyone at the table is there to invest, not to sell.</p></div>
         <ol className="sx-rev">
           {[['Before', 'Guest profiles before you arrive: roles, focus, check sizes.'], ['During', 'Short intros, the expert’s view, open conversation.'], ['After', 'Intros to anyone you want to follow up with.']].map(([h, p], i) => <li key={h} className={'rv d' + i}><b>{String(i + 1).padStart(2, '0')}</b><h3>{h}</h3><p>{p}</p></li>)}
