@@ -35,7 +35,17 @@ export const SECTOR_EVENTS = [
     // Role, bio and portrait from the New York, 3 Dec 2026 moderator brief (Alex was a guest there).
     guest: {
       name: 'Alex Burg', role: 'Founder & Managing Partner, The Mars Fund', photo: '/sector/alex-burg.jpg',
-      bio: 'Founded The Mars Fund in 2025 to back companies building on the Moon and Mars. Nine years on NASA human spaceflight programmes before that.',
+      bio: [
+        'Alex founded The Mars Fund, a New York venture fund investing across the space industry with a focus on the Moon and Mars. Its first investment is Symphony Space, which is building a modular robotic space station.',
+        'He came to investing as an engineer: nine years on NASA human spaceflight programmes at Bryce Space and Technology, and Senior Engineer at The Aerospace Corporation. At the dinner he shares where capital in space is going and what is investable today.',
+      ],
+      // Four cards under the guest block: big word, short line.
+      facts: [
+        ['2025', 'Founded The Mars Fund in New York'],
+        ['Moon & Mars', 'The fund\u2019s focus across the space industry'],
+        ['9 years', 'On NASA human spaceflight programmes at Bryce Space and Technology'],
+        ['Symphony Space', 'First investment: a modular robotic space station'],
+      ],
     },
   },
   {
