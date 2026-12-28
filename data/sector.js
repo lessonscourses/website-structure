@@ -30,8 +30,8 @@ export const SECTOR_EVENTS = [
     slug: 'newyork140127', city: 'New York', day: 14, dow: 'Thu', month: 'January', year: 2027, iso: '2027-01-14',
     img: `${PB}/pbc_1687431684/3ekp0dcj4zcu2hv/legends_new_york_12_01_l1xlmkhvhb.webp`,
     video: `${PB}/pbc_1321337024/rtp08meg2xtt0oh/hero_new_york_vtov57g064.mp4`,
-    // TODO: role and photo of Alex Burg from The Mars Fund deck
-    guest: { name: 'Alex Burg', role: 'The Mars Fund', photo: null },
+    // Role from the guest logo database (New York, 3 Dec 2026). TODO: photo
+    guest: { name: 'Alex Burg', role: 'Founder & Managing Partner, The Mars Fund', photo: null },
   },
   {
     slug: 'boston270127', city: 'Boston', day: 27, dow: 'Wed', month: 'January', year: 2027, iso: '2027-01-27',
@@ -52,13 +52,31 @@ export const sectorUpcoming = (now = new Date()) => SECTOR_EVENTS.filter((e) => 
 const R = `${PB}/pbc_1321337024`;
 export const PROOF = {
   text: 'Up to 10 guests, so every investor talks to every other investor.',
-  // Logos of funds whose investors came to past dinners. Put the files in public/funds/ and set logo, e.g. '/funds/incred.svg'.
-  // Until a logo is set, the name is shown as a wordmark in the same running line.
+  // Funds whose investors came to past Legends10 dinners (New York, London, Miami, Dubai). Black logos on transparent,
+  // from the guest logo database; h is the display height in px so wide and square logos look the same size.
   funds: [
-    { name: 'InCred Global Wealth', logo: null },
-    { name: 'Parkway Venture Capital', logo: null },
-    { name: 'Begin Capital', logo: null },
-    { name: 'BitBull Capital', logo: null },
+    { name: 'Nodenza Venture Partners', logo: '/funds/nodenza-venture-partners.png', h: 29 },
+    { name: 'Private Office Ventures', logo: '/funds/private-office-ventures.png', h: 62 },
+    { name: 'Sakal Group Family Office', logo: '/funds/sakal-group-family-office.png', h: 62 },
+    { name: 'Begin Capital', logo: '/funds/begin-capital.png', h: 34 },
+    { name: 'Eight Peaks Group', logo: '/funds/eight-peaks-group.png', h: 33 },
+    { name: 'Founders Capital', logo: '/funds/founders-capital.png', h: 44 },
+    { name: 'Malveira Capital', logo: '/funds/malveira-capital.png', h: 34 },
+    { name: 'Resolve Capital', logo: '/funds/resolve-capital.png', h: 62 },
+    { name: 'Ascendo Venture Capital', logo: '/funds/ascendo-vc.png', h: 43 },
+    { name: 'Brahmin Partners', logo: '/funds/brahmin-partners.png', h: 43 },
+    { name: 'LongevityTech.fund', logo: '/funds/longevitytech-fund.png', h: 62 },
+    { name: 'Naples Technology Ventures', logo: '/funds/naples-technology-ventures.png', h: 42 },
+    { name: 'Parkway Venture Capital', logo: '/funds/parkway-venture-capital.png', h: 31 },
+    { name: 'Faculty Group', logo: '/funds/faculty-group.png', h: 32 },
+    { name: 'InCred Global Wealth', logo: '/funds/incred-global-wealth.png', h: 50 },
+    { name: 'TVM Ventures', logo: '/funds/tvm-ventures.png', h: 29 },
+    { name: 'BitBull Capital', logo: '/funds/bitbull-capital.png', h: 41 },
+    { name: 'EM Capital', logo: '/funds/e-m-capital.png', h: 35 },
+    { name: 'GPO Fund', logo: '/funds/gpo-fund.png', h: 62 },
+    { name: 'Holistic Capital', logo: '/funds/holistic-capital.png', h: 54 },
+    { name: 'Koru Capital', logo: '/funds/koru-capital.png', h: 38 },
+    { name: 'The Mars Fund', logo: '/funds/the-mars-fund.png', h: 50 },
   ],
   video: `${R}/fvf81wi3z8yyqoc/dinner_highlights_52qlnbx1om.mp4`,
   poster: `${R}/ibqif2nbm23j36g/dinner_highlights_poster_fz0fx8gdum.jpg`,
